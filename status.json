@@ -1,0 +1,2327 @@
+{
+ "schema": 1,
+ "generated": "2026-12-12T09:05:34Z",
+ "generated_epoch": 1797066334,
+ "source": "https://github.com/pkgforge-dev/docker-archlinux",
+ "site_url": "https://pkgforge-dev.github.io/docker-archlinux/",
+ "images": {
+  "ghcr": "ghcr.io/pkgforge-dev/archlinux",
+  "hub": "docker.io/pkgforge/archlinux"
+ },
+ "interval": {
+  "workflow": ".github/workflows/build-deploy.yml",
+  "gap_days": 1,
+  "tolerance_days": 3
+ },
+ "budget": {
+  "seconds": 600,
+  "used": 62,
+  "exhausted": false
+ },
+ "latest": {
+  "state": "published",
+  "error": null,
+  "digest": "sha256:23bf3b9551080899595eb6474583f8c39442f1d8ecdf90ebe12c5ca98ffb2b4b",
+  "platforms": [
+   "linux/amd64",
+   "linux/arm64",
+   "linux/arm/v7",
+   "linux/loong64",
+   "linux/ppc",
+   "linux/ppc64",
+   "linux/ppc64le",
+   "linux/riscv64"
+  ],
+  "missing": [],
+  "extra": [],
+  "hub_digest": "sha256:23bf3b9551080899595eb6474583f8c39442f1d8ecdf90ebe12c5ca98ffb2b4b",
+  "hub_match": true
+ },
+ "registries": {
+  "ghcr": {
+   "image": "ghcr.io/pkgforge-dev/archlinux",
+   "read": true,
+   "error": null,
+   "tags": 1374
+  },
+  "hub": {
+   "image": "docker.io/pkgforge/archlinux",
+   "read": true,
+   "error": null,
+   "tags": 1374
+  },
+  "parity": 1,
+  "rolling": {
+   "total": 17,
+   "same": 17,
+   "differs": [],
+   "unknown": 0
+  },
+  "pinned": {
+   "total": 1357,
+   "present": 1357,
+   "missing": 0,
+   "missing_names": []
+  },
+  "index": {
+   "tags": 207,
+   "same": 207,
+   "unknown": 0,
+   "ratio": 1
+  },
+  "drift_runs": 0
+ },
+ "builds": {
+  "workflow": ".github/workflows/build-deploy.yml",
+  "read": true,
+  "error": null,
+  "default_branch": "main",
+  "runs": 40,
+  "newest_run": {
+   "id": 48954858138,
+   "run_number": 745,
+   "event": "schedule",
+   "status": "completed",
+   "conclusion": "success",
+   "created_at": "2026-12-12T08:55:28Z",
+   "html_url": "https://github.com/pkgforge-dev/docker-archlinux/actions/runs/48954858138"
+  }
+ },
+ "mirror": {
+  "url": "https://pkgforge-dev.github.io/mirror-archlinux/status.json",
+  "read": true,
+  "error": null,
+  "generated": "2026-12-12T01:51:32Z"
+ },
+ "summary": {
+  "ports": 8,
+  "published": 8,
+  "unread": 0,
+  "absent": 0,
+  "with_evidence": 8,
+  "builds_known": 8,
+  "builds_passed": 8
+ },
+ "ports": [
+  {
+   "arch": "amd64",
+   "platform": "linux/amd64",
+   "pacman_arch": "x86_64",
+   "distribution": "Arch Linux",
+   "homepage": "https://archlinux.org",
+   "aliases": [
+    "x86_64",
+    "amd64"
+   ],
+   "repos": [
+    "core",
+    "extra"
+   ],
+   "ghcr": {
+    "state": "published",
+    "error": null,
+    "ref": "x86_64",
+    "digest": "sha256:f004e5a2e7a9d080a3fac31d78129eeb93cc224442cb790ba2662ada48ba6bfb",
+    "image_digest": "sha256:02d171b8b4fb2f4dd18d62c54839413175cf4f8afab2b563a0600f4fbac5647d",
+    "created": "2026-12-12T08:55:33Z",
+    "version": "2026.12.12",
+    "revision": "da982523c1a4924c4ff1c9e489447a67c68e34c9",
+    "size": 195634588,
+    "layers": 4,
+    "rolling": {
+     "x86_64": "sha256:f004e5a2e7a9d080a3fac31d78129eeb93cc224442cb790ba2662ada48ba6bfb",
+     "amd64": "sha256:f004e5a2e7a9d080a3fac31d78129eeb93cc224442cb790ba2662ada48ba6bfb"
+    },
+    "tags": {
+     "rolling": 2,
+     "dated": 142,
+     "anchor": 6,
+     "total": 150
+    },
+    "newest_dated": "2026.12.12"
+   },
+   "hub": {
+    "state": "published",
+    "error": null,
+    "match": true,
+    "rolling": {
+     "x86_64": "sha256:f004e5a2e7a9d080a3fac31d78129eeb93cc224442cb790ba2662ada48ba6bfb",
+     "amd64": "sha256:f004e5a2e7a9d080a3fac31d78129eeb93cc224442cb790ba2662ada48ba6bfb"
+    },
+    "tags": {
+     "rolling": 2,
+     "dated": 142,
+     "anchor": 6,
+     "total": 150
+    },
+    "newest_dated": "2026.12.12"
+   },
+   "parity": {
+    "tags": 150,
+    "same": 150,
+    "unknown": 0,
+    "ratio": 1
+   },
+   "age_seconds": 601,
+   "in_latest": true,
+   "latest_current": true,
+   "evidence": {
+    "digest": "sha256:f004e5a2e7a9d080a3fac31d78129eeb93cc224442cb790ba2662ada48ba6bfb",
+    "packages": 137,
+    "bytes": 128364355,
+    "installed_bytes": 539425092,
+    "anchor": "7.1.0.r9.g54d9411-4",
+    "built": "2026-12-12T08:55:33Z",
+    "source_commit": "da982523c1a4924c4ff1c9e489447a67c68e34c9",
+    "version_id": "2026.12.12",
+    "source": "artifact",
+    "run_id": 48954858138,
+    "matches": true,
+    "error": null
+   },
+   "build": {
+    "job_id": 150570407896,
+    "result": "success",
+    "started": "2026-12-12T08:55:38Z",
+    "completed": "2026-12-12T08:58:35Z",
+    "duration_seconds": 177,
+    "run_id": 48954858138,
+    "run_url": "https://github.com/pkgforge-dev/docker-archlinux/actions/runs/48954858138",
+    "job_url": "https://github.com/pkgforge-dev/docker-archlinux/actions/runs/48954858138/job/150570407896",
+    "event": "schedule",
+    "head_sha": "da982523c1a4924c4ff1c9e489447a67c68e34c9"
+   },
+   "builds": [
+    {
+     "result": "success",
+     "started": "2026-12-12T08:55:38Z",
+     "duration_seconds": 177,
+     "run_id": 48954858138,
+     "job_id": 150570407896
+    },
+    {
+     "result": "success",
+     "started": "2026-12-11T08:38:01Z",
+     "duration_seconds": 201,
+     "run_id": 48746544926,
+     "job_id": 149851576155
+    },
+    {
+     "result": "success",
+     "started": "2026-12-10T07:03:58Z",
+     "duration_seconds": 169,
+     "run_id": 48492444223,
+     "job_id": 148966471316
+    },
+    {
+     "result": "success",
+     "started": "2026-12-09T02:51:40Z",
+     "duration_seconds": 159,
+     "run_id": 48216384904,
+     "job_id": 148005253731
+    },
+    {
+     "result": "success",
+     "started": "2026-12-08T05:45:28Z",
+     "duration_seconds": 227,
+     "run_id": 47996713327,
+     "job_id": 147241817575
+    },
+    {
+     "result": "success",
+     "started": "2026-12-07T17:19:59Z",
+     "duration_seconds": 203,
+     "run_id": 47877368770,
+     "job_id": 146832800092
+    },
+    {
+     "result": "success",
+     "started": "2026-12-06T14:33:54Z",
+     "duration_seconds": 163,
+     "run_id": 47661574448,
+     "job_id": 146120123344
+    },
+    {
+     "result": "success",
+     "started": "2026-12-05T00:01:23Z",
+     "duration_seconds": 163,
+     "run_id": 47451239239,
+     "job_id": 145453318778
+    },
+    {
+     "result": "success",
+     "started": "2026-12-04T06:08:42Z",
+     "duration_seconds": 188,
+     "run_id": 47279012628,
+     "job_id": 144859796126
+    },
+    {
+     "result": "success",
+     "started": "2026-12-03T05:21:07Z",
+     "duration_seconds": 191,
+     "run_id": 47041915923,
+     "job_id": 144032161710
+    },
+    {
+     "result": "success",
+     "started": "2026-12-02T00:03:13Z",
+     "duration_seconds": 278,
+     "run_id": 46775414274,
+     "job_id": 143099558436
+    },
+    {
+     "result": "success",
+     "started": "2026-12-01T07:51:40Z",
+     "duration_seconds": 175,
+     "run_id": 46601831214,
+     "job_id": 142484798951
+    },
+    {
+     "result": "success",
+     "started": "2026-11-30T17:12:01Z",
+     "duration_seconds": 178,
+     "run_id": 46470564582,
+     "job_id": 142031036598
+    },
+    {
+     "result": "success",
+     "started": "2026-11-29T14:25:50Z",
+     "duration_seconds": 225,
+     "run_id": 46272768898,
+     "job_id": 141377188429
+    },
+    {
+     "result": "success",
+     "started": "2026-11-28T00:38:38Z",
+     "duration_seconds": 206,
+     "run_id": 46088961884,
+     "job_id": 140805160204
+    },
+    {
+     "result": "success",
+     "started": "2026-11-27T01:06:03Z",
+     "duration_seconds": 169,
+     "run_id": 45920583690,
+     "job_id": 140250151090
+    },
+    {
+     "result": "success",
+     "started": "2026-11-26T01:05:29Z",
+     "duration_seconds": 234,
+     "run_id": 45733308465,
+     "job_id": 139620461218
+    },
+    {
+     "result": "success",
+     "started": "2026-11-25T01:30:02Z",
+     "duration_seconds": 200,
+     "run_id": 45526160114,
+     "job_id": 138910021833
+    },
+    {
+     "result": "success",
+     "started": "2026-11-24T03:25:46Z",
+     "duration_seconds": 169,
+     "run_id": 45319421202,
+     "job_id": 138194121684
+    },
+    {
+     "result": "success",
+     "started": "2026-11-23T16:14:24Z",
+     "duration_seconds": 237,
+     "run_id": 45214190660,
+     "job_id": 137830870471
+    },
+    {
+     "result": "success",
+     "started": "2026-11-22T13:28:40Z",
+     "duration_seconds": 182,
+     "run_id": 45027664160,
+     "job_id": 137224161115
+    },
+    {
+     "result": "success",
+     "started": "2026-11-21T13:41:26Z",
+     "duration_seconds": 159,
+     "run_id": 44909701886,
+     "job_id": 136863535796
+    }
+   ],
+   "mirror": {
+    "read": true,
+    "current": true,
+    "lag_seconds": 0,
+    "targets": [
+     {
+      "target": "x86_64-core",
+      "repo": "core",
+      "found": true,
+      "current": true,
+      "lag_seconds": 0,
+      "age_seconds": 15660,
+      "ratio_files": 1,
+      "state": "promoted"
+     },
+     {
+      "target": "x86_64-extra",
+      "repo": "extra",
+      "found": true,
+      "current": true,
+      "lag_seconds": 0,
+      "age_seconds": 394,
+      "ratio_files": 1,
+      "state": "promoted"
+     }
+    ]
+   }
+  },
+  {
+   "arch": "arm64",
+   "platform": "linux/arm64",
+   "pacman_arch": "aarch64",
+   "distribution": "Arch Linux ARM",
+   "homepage": "https://archlinuxarm.org",
+   "aliases": [
+    "aarch64",
+    "arm64"
+   ],
+   "repos": [
+    "core",
+    "extra",
+    "alarm",
+    "aur"
+   ],
+   "ghcr": {
+    "state": "published",
+    "error": null,
+    "ref": "aarch64",
+    "digest": "sha256:44a00b82e46fd95353f34966e3f0d90f1cabfd0194f116056aec8f486843a0b3",
+    "image_digest": "sha256:097b1caf0439dde37cda1f729c741bbf398dfaa7497b3bd53779200f6e6b37ae",
+    "created": "2026-12-12T08:55:33Z",
+    "version": "2026.12.12",
+    "revision": "da982523c1a4924c4ff1c9e489447a67c68e34c9",
+    "size": 202009385,
+    "layers": 4,
+    "rolling": {
+     "aarch64": "sha256:44a00b82e46fd95353f34966e3f0d90f1cabfd0194f116056aec8f486843a0b3",
+     "arm64": "sha256:44a00b82e46fd95353f34966e3f0d90f1cabfd0194f116056aec8f486843a0b3"
+    },
+    "tags": {
+     "rolling": 2,
+     "dated": 142,
+     "anchor": 6,
+     "total": 150
+    },
+    "newest_dated": "2026.12.12"
+   },
+   "hub": {
+    "state": "published",
+    "error": null,
+    "match": true,
+    "rolling": {
+     "aarch64": "sha256:44a00b82e46fd95353f34966e3f0d90f1cabfd0194f116056aec8f486843a0b3",
+     "arm64": "sha256:44a00b82e46fd95353f34966e3f0d90f1cabfd0194f116056aec8f486843a0b3"
+    },
+    "tags": {
+     "rolling": 2,
+     "dated": 142,
+     "anchor": 6,
+     "total": 150
+    },
+    "newest_dated": "2026.12.12"
+   },
+   "parity": {
+    "tags": 150,
+    "same": 150,
+    "unknown": 0,
+    "ratio": 1
+   },
+   "age_seconds": 601,
+   "in_latest": true,
+   "latest_current": true,
+   "evidence": {
+    "digest": "sha256:44a00b82e46fd95353f34966e3f0d90f1cabfd0194f116056aec8f486843a0b3",
+    "packages": 137,
+    "bytes": 115894764,
+    "installed_bytes": 625415088,
+    "anchor": "7.1.0.r9.g54d9411-4",
+    "built": "2026-12-12T08:55:33Z",
+    "source_commit": "da982523c1a4924c4ff1c9e489447a67c68e34c9",
+    "version_id": "2026.12.12",
+    "source": "artifact",
+    "run_id": 48954858138,
+    "matches": true,
+    "error": null
+   },
+   "build": {
+    "job_id": 150570407877,
+    "result": "success",
+    "started": "2026-12-12T08:55:38Z",
+    "completed": "2026-12-12T09:00:38Z",
+    "duration_seconds": 300,
+    "run_id": 48954858138,
+    "run_url": "https://github.com/pkgforge-dev/docker-archlinux/actions/runs/48954858138",
+    "job_url": "https://github.com/pkgforge-dev/docker-archlinux/actions/runs/48954858138/job/150570407877",
+    "event": "schedule",
+    "head_sha": "da982523c1a4924c4ff1c9e489447a67c68e34c9"
+   },
+   "builds": [
+    {
+     "result": "success",
+     "started": "2026-12-12T08:55:38Z",
+     "duration_seconds": 300,
+     "run_id": 48954858138,
+     "job_id": 150570407877
+    },
+    {
+     "result": "success",
+     "started": "2026-12-11T08:38:01Z",
+     "duration_seconds": 277,
+     "run_id": 48746544926,
+     "job_id": 149851576265
+    },
+    {
+     "result": "success",
+     "started": "2026-12-10T07:03:58Z",
+     "duration_seconds": 358,
+     "run_id": 48492444223,
+     "job_id": 148966471258
+    },
+    {
+     "result": "success",
+     "started": "2026-12-09T02:51:40Z",
+     "duration_seconds": 316,
+     "run_id": 48216384904,
+     "job_id": 148005253720
+    },
+    {
+     "result": "success",
+     "started": "2026-12-08T05:45:28Z",
+     "duration_seconds": 288,
+     "run_id": 47996713327,
+     "job_id": 147241817408
+    },
+    {
+     "result": "success",
+     "started": "2026-12-07T17:20:00Z",
+     "duration_seconds": 304,
+     "run_id": 47877368770,
+     "job_id": 146832812696
+    },
+    {
+     "result": "success",
+     "started": "2026-12-06T14:33:54Z",
+     "duration_seconds": 289,
+     "run_id": 47661574448,
+     "job_id": 146120123362
+    },
+    {
+     "result": "success",
+     "started": "2026-12-05T00:01:23Z",
+     "duration_seconds": 249,
+     "run_id": 47451239239,
+     "job_id": 145453318802
+    },
+    {
+     "result": "success",
+     "started": "2026-12-04T06:09:18Z",
+     "duration_seconds": 297,
+     "run_id": 47279012628,
+     "job_id": 144859796224
+    },
+    {
+     "result": "success",
+     "started": "2026-12-03T05:21:07Z",
+     "duration_seconds": 306,
+     "run_id": 47041915923,
+     "job_id": 144032161660
+    },
+    {
+     "result": "success",
+     "started": "2026-12-02T00:03:13Z",
+     "duration_seconds": 317,
+     "run_id": 46775414274,
+     "job_id": 143099558403
+    },
+    {
+     "result": "success",
+     "started": "2026-12-01T07:51:40Z",
+     "duration_seconds": 216,
+     "run_id": 46601831214,
+     "job_id": 142484798959
+    },
+    {
+     "result": "success",
+     "started": "2026-11-30T17:12:01Z",
+     "duration_seconds": 305,
+     "run_id": 46470564582,
+     "job_id": 142031036472
+    },
+    {
+     "result": "success",
+     "started": "2026-11-29T14:25:49Z",
+     "duration_seconds": 262,
+     "run_id": 46272768898,
+     "job_id": 141377188474
+    },
+    {
+     "result": "success",
+     "started": "2026-11-28T00:38:37Z",
+     "duration_seconds": 240,
+     "run_id": 46088961884,
+     "job_id": 140805160157
+    },
+    {
+     "result": "success",
+     "started": "2026-11-27T01:06:04Z",
+     "duration_seconds": 283,
+     "run_id": 45920583690,
+     "job_id": 140250151067
+    },
+    {
+     "result": "success",
+     "started": "2026-11-26T01:05:29Z",
+     "duration_seconds": 336,
+     "run_id": 45733308465,
+     "job_id": 139620461242
+    },
+    {
+     "result": "success",
+     "started": "2026-11-25T01:30:03Z",
+     "duration_seconds": 279,
+     "run_id": 45526160114,
+     "job_id": 138910021835
+    },
+    {
+     "result": "success",
+     "started": "2026-11-24T03:25:46Z",
+     "duration_seconds": 261,
+     "run_id": 45319421202,
+     "job_id": 138194121818
+    },
+    {
+     "result": "success",
+     "started": "2026-11-23T16:14:24Z",
+     "duration_seconds": 297,
+     "run_id": 45214190660,
+     "job_id": 137830870412
+    },
+    {
+     "result": "success",
+     "started": "2026-11-22T13:28:40Z",
+     "duration_seconds": 284,
+     "run_id": 45027664160,
+     "job_id": 137224161052
+    },
+    {
+     "result": "success",
+     "started": "2026-11-21T13:40:38Z",
+     "duration_seconds": 260,
+     "run_id": 44909701886,
+     "job_id": 136863535798
+    }
+   ],
+   "mirror": {
+    "read": true,
+    "current": true,
+    "lag_seconds": 0,
+    "targets": [
+     {
+      "target": "aarch64-core",
+      "repo": "core",
+      "found": true,
+      "current": true,
+      "lag_seconds": 0,
+      "age_seconds": 15660,
+      "ratio_files": 1,
+      "state": "promoted"
+     },
+     {
+      "target": "aarch64-extra",
+      "repo": "extra",
+      "found": true,
+      "current": true,
+      "lag_seconds": 0,
+      "age_seconds": 15660,
+      "ratio_files": 1,
+      "state": "promoted"
+     },
+     {
+      "target": "aarch64-alarm",
+      "repo": "alarm",
+      "found": true,
+      "current": true,
+      "lag_seconds": 0,
+      "age_seconds": 15660,
+      "ratio_files": 1,
+      "state": "promoted"
+     },
+     {
+      "target": "aarch64-aur",
+      "repo": "aur",
+      "found": true,
+      "current": true,
+      "lag_seconds": 0,
+      "age_seconds": 2540093,
+      "ratio_files": 1,
+      "state": "promoted"
+     }
+    ]
+   }
+  },
+  {
+   "arch": "armv7",
+   "platform": "linux/arm/v7",
+   "pacman_arch": "armv7h",
+   "distribution": "Arch Linux ARM",
+   "homepage": "https://archlinuxarm.org",
+   "aliases": [
+    "armv7l",
+    "armv7h",
+    "armv7"
+   ],
+   "repos": [
+    "core",
+    "extra",
+    "alarm",
+    "aur"
+   ],
+   "ghcr": {
+    "state": "published",
+    "error": null,
+    "ref": "armv7l",
+    "digest": "sha256:dda6b44af19eae57a73a81bdc481c8348ed18fcf47cdfbb35309d4e15ccf27ef",
+    "image_digest": "sha256:05057320c7782cbfb54d03f247be643ba91b5b36b1f49e429bf1fccd30dabf12",
+    "created": "2026-12-12T08:55:33Z",
+    "version": "2026.12.12",
+    "revision": "da982523c1a4924c4ff1c9e489447a67c68e34c9",
+    "size": 189713378,
+    "layers": 4,
+    "rolling": {
+     "armv7l": "sha256:dda6b44af19eae57a73a81bdc481c8348ed18fcf47cdfbb35309d4e15ccf27ef",
+     "armv7h": "sha256:dda6b44af19eae57a73a81bdc481c8348ed18fcf47cdfbb35309d4e15ccf27ef",
+     "armv7": "sha256:dda6b44af19eae57a73a81bdc481c8348ed18fcf47cdfbb35309d4e15ccf27ef"
+    },
+    "tags": {
+     "rolling": 3,
+     "dated": 213,
+     "anchor": 9,
+     "total": 225
+    },
+    "newest_dated": "2026.12.12"
+   },
+   "hub": {
+    "state": "published",
+    "error": null,
+    "match": true,
+    "rolling": {
+     "armv7l": "sha256:dda6b44af19eae57a73a81bdc481c8348ed18fcf47cdfbb35309d4e15ccf27ef",
+     "armv7h": "sha256:dda6b44af19eae57a73a81bdc481c8348ed18fcf47cdfbb35309d4e15ccf27ef",
+     "armv7": "sha256:dda6b44af19eae57a73a81bdc481c8348ed18fcf47cdfbb35309d4e15ccf27ef"
+    },
+    "tags": {
+     "rolling": 3,
+     "dated": 213,
+     "anchor": 9,
+     "total": 225
+    },
+    "newest_dated": "2026.12.12"
+   },
+   "parity": {
+    "tags": 225,
+    "same": 225,
+    "unknown": 0,
+    "ratio": 1
+   },
+   "age_seconds": 601,
+   "in_latest": true,
+   "latest_current": true,
+   "evidence": {
+    "digest": "sha256:dda6b44af19eae57a73a81bdc481c8348ed18fcf47cdfbb35309d4e15ccf27ef",
+    "packages": 137,
+    "bytes": 108983080,
+    "installed_bytes": 499100785,
+    "anchor": "7.1.0.r9.g54d9411-4",
+    "built": "2026-12-12T08:55:33Z",
+    "source_commit": "da982523c1a4924c4ff1c9e489447a67c68e34c9",
+    "version_id": "2026.12.12",
+    "source": "artifact",
+    "run_id": 48954858138,
+    "matches": true,
+    "error": null
+   },
+   "build": {
+    "job_id": 150570407817,
+    "result": "success",
+    "started": "2026-12-12T08:55:38Z",
+    "completed": "2026-12-12T09:00:43Z",
+    "duration_seconds": 305,
+    "run_id": 48954858138,
+    "run_url": "https://github.com/pkgforge-dev/docker-archlinux/actions/runs/48954858138",
+    "job_url": "https://github.com/pkgforge-dev/docker-archlinux/actions/runs/48954858138/job/150570407817",
+    "event": "schedule",
+    "head_sha": "da982523c1a4924c4ff1c9e489447a67c68e34c9"
+   },
+   "builds": [
+    {
+     "result": "success",
+     "started": "2026-12-12T08:55:38Z",
+     "duration_seconds": 305,
+     "run_id": 48954858138,
+     "job_id": 150570407817
+    },
+    {
+     "result": "success",
+     "started": "2026-12-11T08:38:01Z",
+     "duration_seconds": 319,
+     "run_id": 48746544926,
+     "job_id": 149851576355
+    },
+    {
+     "result": "success",
+     "started": "2026-12-10T07:03:59Z",
+     "duration_seconds": 316,
+     "run_id": 48492444223,
+     "job_id": 148966471320
+    },
+    {
+     "result": "success",
+     "started": "2026-12-09T02:51:40Z",
+     "duration_seconds": 343,
+     "run_id": 48216384904,
+     "job_id": 148005253803
+    },
+    {
+     "result": "success",
+     "started": "2026-12-08T05:45:28Z",
+     "duration_seconds": 339,
+     "run_id": 47996713327,
+     "job_id": 147241817464
+    },
+    {
+     "result": "success",
+     "started": "2026-12-07T17:19:59Z",
+     "duration_seconds": 273,
+     "run_id": 47877368770,
+     "job_id": 146832799780
+    },
+    {
+     "result": "success",
+     "started": "2026-12-06T14:33:54Z",
+     "duration_seconds": 280,
+     "run_id": 47661574448,
+     "job_id": 146120123389
+    },
+    {
+     "result": "success",
+     "started": "2026-12-05T00:01:24Z",
+     "duration_seconds": 345,
+     "run_id": 47451239239,
+     "job_id": 145453318829
+    },
+    {
+     "result": "success",
+     "started": "2026-12-04T06:09:15Z",
+     "duration_seconds": 370,
+     "run_id": 47279012628,
+     "job_id": 144859796273
+    },
+    {
+     "result": "success",
+     "started": "2026-12-03T05:21:06Z",
+     "duration_seconds": 414,
+     "run_id": 47041915923,
+     "job_id": 144032161728
+    },
+    {
+     "result": "success",
+     "started": "2026-12-02T00:03:13Z",
+     "duration_seconds": 362,
+     "run_id": 46775414274,
+     "job_id": 143099558351
+    },
+    {
+     "result": "success",
+     "started": "2026-12-01T07:51:41Z",
+     "duration_seconds": 350,
+     "run_id": 46601831214,
+     "job_id": 142484799010
+    },
+    {
+     "result": "success",
+     "started": "2026-11-30T17:12:00Z",
+     "duration_seconds": 278,
+     "run_id": 46470564582,
+     "job_id": 142031036436
+    },
+    {
+     "result": "success",
+     "started": "2026-11-29T14:25:50Z",
+     "duration_seconds": 300,
+     "run_id": 46272768898,
+     "job_id": 141377188473
+    },
+    {
+     "result": "success",
+     "started": "2026-11-28T00:38:37Z",
+     "duration_seconds": 352,
+     "run_id": 46088961884,
+     "job_id": 140805160187
+    },
+    {
+     "result": "success",
+     "started": "2026-11-27T01:06:03Z",
+     "duration_seconds": 319,
+     "run_id": 45920583690,
+     "job_id": 140250151104
+    },
+    {
+     "result": "success",
+     "started": "2026-11-26T01:05:29Z",
+     "duration_seconds": 402,
+     "run_id": 45733308465,
+     "job_id": 139620461379
+    },
+    {
+     "result": "success",
+     "started": "2026-11-25T01:30:02Z",
+     "duration_seconds": 295,
+     "run_id": 45526160114,
+     "job_id": 138910021802
+    },
+    {
+     "result": "success",
+     "started": "2026-11-24T03:25:46Z",
+     "duration_seconds": 285,
+     "run_id": 45319421202,
+     "job_id": 138194121723
+    },
+    {
+     "result": "success",
+     "started": "2026-11-23T16:14:23Z",
+     "duration_seconds": 334,
+     "run_id": 45214190660,
+     "job_id": 137830870259
+    },
+    {
+     "result": "success",
+     "started": "2026-11-22T13:28:40Z",
+     "duration_seconds": 348,
+     "run_id": 45027664160,
+     "job_id": 137224161034
+    },
+    {
+     "result": "success",
+     "started": "2026-11-21T13:40:44Z",
+     "duration_seconds": 348,
+     "run_id": 44909701886,
+     "job_id": 136863535795
+    }
+   ],
+   "mirror": {
+    "read": true,
+    "current": true,
+    "lag_seconds": 0,
+    "targets": [
+     {
+      "target": "armv7h-core",
+      "repo": "core",
+      "found": true,
+      "current": true,
+      "lag_seconds": 0,
+      "age_seconds": 15660,
+      "ratio_files": 1,
+      "state": "promoted"
+     },
+     {
+      "target": "armv7h-extra",
+      "repo": "extra",
+      "found": true,
+      "current": true,
+      "lag_seconds": 0,
+      "age_seconds": 15660,
+      "ratio_files": 1,
+      "state": "promoted"
+     },
+     {
+      "target": "armv7h-alarm",
+      "repo": "alarm",
+      "found": true,
+      "current": true,
+      "lag_seconds": 0,
+      "age_seconds": 15660,
+      "ratio_files": 1,
+      "state": "promoted"
+     },
+     {
+      "target": "armv7h-aur",
+      "repo": "aur",
+      "found": true,
+      "current": true,
+      "lag_seconds": 0,
+      "age_seconds": 2342107,
+      "ratio_files": 1,
+      "state": "promoted"
+     }
+    ]
+   }
+  },
+  {
+   "arch": "loong64",
+   "platform": "linux/loong64",
+   "pacman_arch": "loong64",
+   "distribution": "Arch Linux for Loong64 (LCPU)",
+   "homepage": "https://loongarchlinux.lcpu.dev",
+   "aliases": [
+    "loongarch64",
+    "loong64"
+   ],
+   "repos": [
+    "core",
+    "extra"
+   ],
+   "ghcr": {
+    "state": "published",
+    "error": null,
+    "ref": "loongarch64",
+    "digest": "sha256:942845378b021bb306afd832a5d08a59d4a39c1fd9de5a4b02dde30fc2f3f749",
+    "image_digest": "sha256:44ac3049901066c0eb4032af03843ca166f8ff3d6802bd8be75fb0bc54f64867",
+    "created": "2026-12-12T08:55:33Z",
+    "version": "2026.12.12",
+    "revision": "da982523c1a4924c4ff1c9e489447a67c68e34c9",
+    "size": 207015595,
+    "layers": 4,
+    "rolling": {
+     "loongarch64": "sha256:942845378b021bb306afd832a5d08a59d4a39c1fd9de5a4b02dde30fc2f3f749",
+     "loong64": "sha256:942845378b021bb306afd832a5d08a59d4a39c1fd9de5a4b02dde30fc2f3f749"
+    },
+    "tags": {
+     "rolling": 2,
+     "dated": 140,
+     "anchor": 6,
+     "total": 148
+    },
+    "newest_dated": "2026.12.12"
+   },
+   "hub": {
+    "state": "published",
+    "error": null,
+    "match": true,
+    "rolling": {
+     "loongarch64": "sha256:942845378b021bb306afd832a5d08a59d4a39c1fd9de5a4b02dde30fc2f3f749",
+     "loong64": "sha256:942845378b021bb306afd832a5d08a59d4a39c1fd9de5a4b02dde30fc2f3f749"
+    },
+    "tags": {
+     "rolling": 2,
+     "dated": 140,
+     "anchor": 6,
+     "total": 148
+    },
+    "newest_dated": "2026.12.12"
+   },
+   "parity": {
+    "tags": 148,
+    "same": 148,
+    "unknown": 0,
+    "ratio": 1
+   },
+   "age_seconds": 601,
+   "in_latest": true,
+   "latest_current": true,
+   "evidence": {
+    "digest": "sha256:942845378b021bb306afd832a5d08a59d4a39c1fd9de5a4b02dde30fc2f3f749",
+    "packages": 137,
+    "bytes": 134847111,
+    "installed_bytes": 677404848,
+    "anchor": "7.1.0.r9.g54d9411-4",
+    "built": "2026-12-12T08:55:33Z",
+    "source_commit": "da982523c1a4924c4ff1c9e489447a67c68e34c9",
+    "version_id": "2026.12.12",
+    "source": "artifact",
+    "run_id": 48954858138,
+    "matches": true,
+    "error": null
+   },
+   "build": {
+    "job_id": 150570408025,
+    "result": "success",
+    "started": "2026-12-12T08:55:38Z",
+    "completed": "2026-12-12T08:59:57Z",
+    "duration_seconds": 259,
+    "run_id": 48954858138,
+    "run_url": "https://github.com/pkgforge-dev/docker-archlinux/actions/runs/48954858138",
+    "job_url": "https://github.com/pkgforge-dev/docker-archlinux/actions/runs/48954858138/job/150570408025",
+    "event": "schedule",
+    "head_sha": "da982523c1a4924c4ff1c9e489447a67c68e34c9"
+   },
+   "builds": [
+    {
+     "result": "success",
+     "started": "2026-12-12T08:55:38Z",
+     "duration_seconds": 259,
+     "run_id": 48954858138,
+     "job_id": 150570408025
+    },
+    {
+     "result": "success",
+     "started": "2026-12-11T08:38:00Z",
+     "duration_seconds": 251,
+     "run_id": 48746544926,
+     "job_id": 149851576246
+    },
+    {
+     "result": "success",
+     "started": "2026-12-10T07:03:58Z",
+     "duration_seconds": 810,
+     "run_id": 48492444223,
+     "job_id": 148966471297
+    },
+    {
+     "result": "success",
+     "started": "2026-12-09T02:51:40Z",
+     "duration_seconds": 446,
+     "run_id": 48216384904,
+     "job_id": 148005253736
+    },
+    {
+     "result": "success",
+     "started": "2026-12-08T05:45:28Z",
+     "duration_seconds": 369,
+     "run_id": 47996713327,
+     "job_id": 147241817635
+    },
+    {
+     "result": "success",
+     "started": "2026-12-07T17:20:00Z",
+     "duration_seconds": 585,
+     "run_id": 47877368770,
+     "job_id": 146832799850
+    },
+    {
+     "result": "success",
+     "started": "2026-12-06T14:33:54Z",
+     "duration_seconds": 626,
+     "run_id": 47661574448,
+     "job_id": 146120123394
+    },
+    {
+     "result": "success",
+     "started": "2026-12-05T00:01:23Z",
+     "duration_seconds": 388,
+     "run_id": 47451239239,
+     "job_id": 145453319084
+    },
+    {
+     "result": "success",
+     "started": "2026-12-04T06:09:41Z",
+     "duration_seconds": 1002,
+     "run_id": 47279012628,
+     "job_id": 144859796241
+    },
+    {
+     "result": "success",
+     "started": "2026-12-03T05:21:07Z",
+     "duration_seconds": 387,
+     "run_id": 47041915923,
+     "job_id": 144032161630
+    },
+    {
+     "result": "success",
+     "started": "2026-12-02T00:03:13Z",
+     "duration_seconds": 375,
+     "run_id": 46775414274,
+     "job_id": 143099558451
+    },
+    {
+     "result": "success",
+     "started": "2026-12-01T07:51:41Z",
+     "duration_seconds": 354,
+     "run_id": 46601831214,
+     "job_id": 142484798983
+    },
+    {
+     "result": "success",
+     "started": "2026-11-30T17:12:00Z",
+     "duration_seconds": 324,
+     "run_id": 46470564582,
+     "job_id": 142031036347
+    },
+    {
+     "result": "success",
+     "started": "2026-11-29T14:26:06Z",
+     "duration_seconds": 351,
+     "run_id": 46272768898,
+     "job_id": 141377188460
+    },
+    {
+     "result": "success",
+     "started": "2026-11-28T00:38:37Z",
+     "duration_seconds": 277,
+     "run_id": 46088961884,
+     "job_id": 140805160185
+    },
+    {
+     "result": "success",
+     "started": "2026-11-27T01:06:03Z",
+     "duration_seconds": 659,
+     "run_id": 45920583690,
+     "job_id": 140250151106
+    },
+    {
+     "result": "success",
+     "started": "2026-11-26T01:05:28Z",
+     "duration_seconds": 331,
+     "run_id": 45733308465,
+     "job_id": 139620461346
+    },
+    {
+     "result": "success",
+     "started": "2026-11-25T01:30:03Z",
+     "duration_seconds": 994,
+     "run_id": 45526160114,
+     "job_id": 138910021758
+    },
+    {
+     "result": "success",
+     "started": "2026-11-24T03:25:46Z",
+     "duration_seconds": 413,
+     "run_id": 45319421202,
+     "job_id": 138194121737
+    },
+    {
+     "result": "success",
+     "started": "2026-11-23T16:14:24Z",
+     "duration_seconds": 343,
+     "run_id": 45214190660,
+     "job_id": 137830870305
+    },
+    {
+     "result": "success",
+     "started": "2026-11-22T13:28:40Z",
+     "duration_seconds": 778,
+     "run_id": 45027664160,
+     "job_id": 137224160906
+    },
+    {
+     "result": "success",
+     "started": "2026-11-21T13:40:37Z",
+     "duration_seconds": 756,
+     "run_id": 44909701886,
+     "job_id": 136863535833
+    }
+   ],
+   "mirror": {
+    "read": true,
+    "current": false,
+    "lag_seconds": 2148075,
+    "targets": [
+     {
+      "target": "loong64-core",
+      "repo": "core",
+      "found": true,
+      "current": true,
+      "lag_seconds": 0,
+      "age_seconds": 15660,
+      "ratio_files": 1,
+      "state": "promoted"
+     },
+     {
+      "target": "loong64-extra",
+      "repo": "extra",
+      "found": true,
+      "current": false,
+      "lag_seconds": 2148075,
+      "age_seconds": 2173921,
+      "ratio_files": 0.7173144876325088,
+      "state": "promoted"
+     }
+    ]
+   }
+  },
+  {
+   "arch": "ppc",
+   "platform": "linux/ppc",
+   "pacman_arch": "powerpc",
+   "distribution": "ArchPOWER",
+   "homepage": "https://archlinuxpower.org",
+   "aliases": [
+    "ppc",
+    "powerpc"
+   ],
+   "repos": [
+    "base",
+    "base-any"
+   ],
+   "ghcr": {
+    "state": "published",
+    "error": null,
+    "ref": "ppc",
+    "digest": "sha256:4b195b43d3cb6c0b8c6b28f9dc98651250545157ee21ac24691394b05fca6c8d",
+    "image_digest": "sha256:69d55e321fb783c51fe798c8f3d3153f4685b6a226722f903f44db51ef1702a7",
+    "created": "2026-12-12T08:55:33Z",
+    "version": "2026.12.12",
+    "revision": "da982523c1a4924c4ff1c9e489447a67c68e34c9",
+    "size": 193916294,
+    "layers": 4,
+    "rolling": {
+     "ppc": "sha256:4b195b43d3cb6c0b8c6b28f9dc98651250545157ee21ac24691394b05fca6c8d",
+     "powerpc": "sha256:4b195b43d3cb6c0b8c6b28f9dc98651250545157ee21ac24691394b05fca6c8d"
+    },
+    "tags": {
+     "rolling": 2,
+     "dated": 132,
+     "anchor": 4,
+     "total": 138
+    },
+    "newest_dated": "2026.12.12"
+   },
+   "hub": {
+    "state": "published",
+    "error": null,
+    "match": true,
+    "rolling": {
+     "ppc": "sha256:4b195b43d3cb6c0b8c6b28f9dc98651250545157ee21ac24691394b05fca6c8d",
+     "powerpc": "sha256:4b195b43d3cb6c0b8c6b28f9dc98651250545157ee21ac24691394b05fca6c8d"
+    },
+    "tags": {
+     "rolling": 2,
+     "dated": 132,
+     "anchor": 4,
+     "total": 138
+    },
+    "newest_dated": "2026.12.12"
+   },
+   "parity": {
+    "tags": 138,
+    "same": 138,
+    "unknown": 0,
+    "ratio": 1
+   },
+   "age_seconds": 601,
+   "in_latest": true,
+   "latest_current": true,
+   "evidence": {
+    "digest": "sha256:4b195b43d3cb6c0b8c6b28f9dc98651250545157ee21ac24691394b05fca6c8d",
+    "packages": 140,
+    "bytes": 161289355,
+    "installed_bytes": 589195726,
+    "anchor": "7.1.0.r9.g54d9411-2.5",
+    "built": "2026-12-12T08:55:33Z",
+    "source_commit": "da982523c1a4924c4ff1c9e489447a67c68e34c9",
+    "version_id": "2026.12.12",
+    "source": "artifact",
+    "run_id": 48954858138,
+    "matches": true,
+    "error": null
+   },
+   "build": {
+    "job_id": 150570407850,
+    "result": "success",
+    "started": "2026-12-12T08:55:39Z",
+    "completed": "2026-12-12T09:00:45Z",
+    "duration_seconds": 306,
+    "run_id": 48954858138,
+    "run_url": "https://github.com/pkgforge-dev/docker-archlinux/actions/runs/48954858138",
+    "job_url": "https://github.com/pkgforge-dev/docker-archlinux/actions/runs/48954858138/job/150570407850",
+    "event": "schedule",
+    "head_sha": "da982523c1a4924c4ff1c9e489447a67c68e34c9"
+   },
+   "builds": [
+    {
+     "result": "success",
+     "started": "2026-12-12T08:55:39Z",
+     "duration_seconds": 306,
+     "run_id": 48954858138,
+     "job_id": 150570407850
+    },
+    {
+     "result": "success",
+     "started": "2026-12-11T08:38:01Z",
+     "duration_seconds": 311,
+     "run_id": 48746544926,
+     "job_id": 149851576243
+    },
+    {
+     "result": "success",
+     "started": "2026-12-10T07:03:59Z",
+     "duration_seconds": 336,
+     "run_id": 48492444223,
+     "job_id": 148966471268
+    },
+    {
+     "result": "success",
+     "started": "2026-12-09T02:51:41Z",
+     "duration_seconds": 314,
+     "run_id": 48216384904,
+     "job_id": 148005253726
+    },
+    {
+     "result": "success",
+     "started": "2026-12-08T05:45:28Z",
+     "duration_seconds": 255,
+     "run_id": 47996713327,
+     "job_id": 147241817467
+    },
+    {
+     "result": "success",
+     "started": "2026-12-07T17:20:00Z",
+     "duration_seconds": 374,
+     "run_id": 47877368770,
+     "job_id": 146832799774
+    },
+    {
+     "result": "success",
+     "started": "2026-12-06T14:33:54Z",
+     "duration_seconds": 246,
+     "run_id": 47661574448,
+     "job_id": 146120123400
+    },
+    {
+     "result": "success",
+     "started": "2026-12-05T00:01:23Z",
+     "duration_seconds": 283,
+     "run_id": 47451239239,
+     "job_id": 145453318793
+    },
+    {
+     "result": "success",
+     "started": "2026-12-04T06:10:53Z",
+     "duration_seconds": 188,
+     "run_id": 47279012628,
+     "job_id": 144859796228
+    },
+    {
+     "result": "success",
+     "started": "2026-12-03T05:21:06Z",
+     "duration_seconds": 241,
+     "run_id": 47041915923,
+     "job_id": 144032161672
+    },
+    {
+     "result": "success",
+     "started": "2026-12-02T00:03:14Z",
+     "duration_seconds": 357,
+     "run_id": 46775414274,
+     "job_id": 143099558519
+    },
+    {
+     "result": "success",
+     "started": "2026-12-01T07:51:41Z",
+     "duration_seconds": 272,
+     "run_id": 46601831214,
+     "job_id": 142484799006
+    },
+    {
+     "result": "success",
+     "started": "2026-11-30T17:12:21Z",
+     "duration_seconds": 246,
+     "run_id": 46470564582,
+     "job_id": 142031036414
+    },
+    {
+     "result": "success",
+     "started": "2026-11-29T14:25:50Z",
+     "duration_seconds": 285,
+     "run_id": 46272768898,
+     "job_id": 141377188425
+    },
+    {
+     "result": "success",
+     "started": "2026-11-28T00:38:37Z",
+     "duration_seconds": 230,
+     "run_id": 46088961884,
+     "job_id": 140805160175
+    },
+    {
+     "result": "success",
+     "started": "2026-11-27T01:06:03Z",
+     "duration_seconds": 227,
+     "run_id": 45920583690,
+     "job_id": 140250150993
+    },
+    {
+     "result": "success",
+     "started": "2026-11-26T01:05:29Z",
+     "duration_seconds": 273,
+     "run_id": 45733308465,
+     "job_id": 139620461385
+    },
+    {
+     "result": "success",
+     "started": "2026-11-25T01:30:02Z",
+     "duration_seconds": 247,
+     "run_id": 45526160114,
+     "job_id": 138910021934
+    },
+    {
+     "result": "success",
+     "started": "2026-11-24T03:25:46Z",
+     "duration_seconds": 337,
+     "run_id": 45319421202,
+     "job_id": 138194121687
+    },
+    {
+     "result": "success",
+     "started": "2026-11-23T16:14:24Z",
+     "duration_seconds": 262,
+     "run_id": 45214190660,
+     "job_id": 137830870382
+    },
+    {
+     "result": "success",
+     "started": "2026-11-22T13:28:40Z",
+     "duration_seconds": 317,
+     "run_id": 45027664160,
+     "job_id": 137224160930
+    },
+    {
+     "result": "success",
+     "started": "2026-11-21T13:40:40Z",
+     "duration_seconds": 284,
+     "run_id": 44909701886,
+     "job_id": 136863535811
+    }
+   ],
+   "mirror": {
+    "read": true,
+    "current": false,
+    "lag_seconds": 4355966,
+    "targets": [
+     {
+      "target": "powerpc-base",
+      "repo": "base",
+      "found": true,
+      "current": false,
+      "lag_seconds": 4355966,
+      "age_seconds": 4555321,
+      "ratio_files": 0.5759002770083103,
+      "state": "promoted"
+     },
+     {
+      "target": "powerpc-base-any",
+      "repo": "base-any",
+      "found": true,
+      "current": true,
+      "lag_seconds": 0,
+      "age_seconds": 2662845,
+      "ratio_files": 1,
+      "state": "promoted"
+     }
+    ]
+   }
+  },
+  {
+   "arch": "ppc64",
+   "platform": "linux/ppc64",
+   "pacman_arch": "powerpc64",
+   "distribution": "ArchPOWER",
+   "homepage": "https://archlinuxpower.org",
+   "aliases": [
+    "ppc64",
+    "powerpc64"
+   ],
+   "repos": [
+    "base",
+    "base-any"
+   ],
+   "ghcr": {
+    "state": "published",
+    "error": null,
+    "ref": "ppc64",
+    "digest": "sha256:561c9fb8053deeb7ec6ba18847372c2a3335d8db7273f1420d4fe16b3e5e8828",
+    "image_digest": "sha256:c45f320e4be802693a90d39e79a0d54a01bd3b7fb6f3970d1a76a94541de9b9c",
+    "created": "2026-12-12T08:55:33Z",
+    "version": "2026.12.12",
+    "revision": "da982523c1a4924c4ff1c9e489447a67c68e34c9",
+    "size": 196242005,
+    "layers": 4,
+    "rolling": {
+     "ppc64": "sha256:561c9fb8053deeb7ec6ba18847372c2a3335d8db7273f1420d4fe16b3e5e8828",
+     "powerpc64": "sha256:561c9fb8053deeb7ec6ba18847372c2a3335d8db7273f1420d4fe16b3e5e8828"
+    },
+    "tags": {
+     "rolling": 2,
+     "dated": 134,
+     "anchor": 4,
+     "total": 140
+    },
+    "newest_dated": "2026.12.12"
+   },
+   "hub": {
+    "state": "published",
+    "error": null,
+    "match": true,
+    "rolling": {
+     "ppc64": "sha256:561c9fb8053deeb7ec6ba18847372c2a3335d8db7273f1420d4fe16b3e5e8828",
+     "powerpc64": "sha256:561c9fb8053deeb7ec6ba18847372c2a3335d8db7273f1420d4fe16b3e5e8828"
+    },
+    "tags": {
+     "rolling": 2,
+     "dated": 134,
+     "anchor": 4,
+     "total": 140
+    },
+    "newest_dated": "2026.12.12"
+   },
+   "parity": {
+    "tags": 140,
+    "same": 140,
+    "unknown": 0,
+    "ratio": 1
+   },
+   "age_seconds": 601,
+   "in_latest": true,
+   "latest_current": true,
+   "evidence": {
+    "digest": "sha256:561c9fb8053deeb7ec6ba18847372c2a3335d8db7273f1420d4fe16b3e5e8828",
+    "packages": 140,
+    "bytes": 165986583,
+    "installed_bytes": 610877664,
+    "anchor": "7.1.0.r9.g54d9411-2.5",
+    "built": "2026-12-12T08:55:33Z",
+    "source_commit": "da982523c1a4924c4ff1c9e489447a67c68e34c9",
+    "version_id": "2026.12.12",
+    "source": "artifact",
+    "run_id": 48954858138,
+    "matches": true,
+    "error": null
+   },
+   "build": {
+    "job_id": 150570407836,
+    "result": "success",
+    "started": "2026-12-12T08:55:38Z",
+    "completed": "2026-12-12T09:00:09Z",
+    "duration_seconds": 271,
+    "run_id": 48954858138,
+    "run_url": "https://github.com/pkgforge-dev/docker-archlinux/actions/runs/48954858138",
+    "job_url": "https://github.com/pkgforge-dev/docker-archlinux/actions/runs/48954858138/job/150570407836",
+    "event": "schedule",
+    "head_sha": "da982523c1a4924c4ff1c9e489447a67c68e34c9"
+   },
+   "builds": [
+    {
+     "result": "success",
+     "started": "2026-12-12T08:55:38Z",
+     "duration_seconds": 271,
+     "run_id": 48954858138,
+     "job_id": 150570407836
+    },
+    {
+     "result": "success",
+     "started": "2026-12-11T08:38:01Z",
+     "duration_seconds": 283,
+     "run_id": 48746544926,
+     "job_id": 149851576141
+    },
+    {
+     "result": "success",
+     "started": "2026-12-10T07:03:58Z",
+     "duration_seconds": 323,
+     "run_id": 48492444223,
+     "job_id": 148966471350
+    },
+    {
+     "result": "success",
+     "started": "2026-12-09T02:51:40Z",
+     "duration_seconds": 246,
+     "run_id": 48216384904,
+     "job_id": 148005253789
+    },
+    {
+     "result": "success",
+     "started": "2026-12-08T05:45:28Z",
+     "duration_seconds": 277,
+     "run_id": 47996713327,
+     "job_id": 147241817497
+    },
+    {
+     "result": "success",
+     "started": "2026-12-07T17:19:59Z",
+     "duration_seconds": 316,
+     "run_id": 47877368770,
+     "job_id": 146832799781
+    },
+    {
+     "result": "success",
+     "started": "2026-12-06T14:33:54Z",
+     "duration_seconds": 230,
+     "run_id": 47661574448,
+     "job_id": 146120123409
+    },
+    {
+     "result": "success",
+     "started": "2026-12-05T00:01:24Z",
+     "duration_seconds": 301,
+     "run_id": 47451239239,
+     "job_id": 145453318858
+    },
+    {
+     "result": "success",
+     "started": "2026-12-04T06:08:43Z",
+     "duration_seconds": 288,
+     "run_id": 47279012628,
+     "job_id": 144859796202
+    },
+    {
+     "result": "success",
+     "started": "2026-12-03T05:21:07Z",
+     "duration_seconds": 284,
+     "run_id": 47041915923,
+     "job_id": 144032161708
+    },
+    {
+     "result": "success",
+     "started": "2026-12-02T00:03:13Z",
+     "duration_seconds": 253,
+     "run_id": 46775414274,
+     "job_id": 143099558306
+    },
+    {
+     "result": "success",
+     "started": "2026-12-01T07:51:41Z",
+     "duration_seconds": 281,
+     "run_id": 46601831214,
+     "job_id": 142484799030
+    },
+    {
+     "result": "success",
+     "started": "2026-11-30T17:12:01Z",
+     "duration_seconds": 237,
+     "run_id": 46470564582,
+     "job_id": 142031036523
+    },
+    {
+     "result": "success",
+     "started": "2026-11-29T14:27:12Z",
+     "duration_seconds": 281,
+     "run_id": 46272768898,
+     "job_id": 141377188495
+    },
+    {
+     "result": "success",
+     "started": "2026-11-28T00:38:37Z",
+     "duration_seconds": 253,
+     "run_id": 46088961884,
+     "job_id": 140805160253
+    },
+    {
+     "result": "success",
+     "started": "2026-11-27T01:06:03Z",
+     "duration_seconds": 253,
+     "run_id": 45920583690,
+     "job_id": 140250151221
+    },
+    {
+     "result": "success",
+     "started": "2026-11-26T01:05:29Z",
+     "duration_seconds": 259,
+     "run_id": 45733308465,
+     "job_id": 139620461317
+    },
+    {
+     "result": "success",
+     "started": "2026-11-25T01:30:03Z",
+     "duration_seconds": 236,
+     "run_id": 45526160114,
+     "job_id": 138910021808
+    },
+    {
+     "result": "success",
+     "started": "2026-11-24T03:25:45Z",
+     "duration_seconds": 210,
+     "run_id": 45319421202,
+     "job_id": 138194121669
+    },
+    {
+     "result": "success",
+     "started": "2026-11-23T16:14:24Z",
+     "duration_seconds": 260,
+     "run_id": 45214190660,
+     "job_id": 137830870284
+    },
+    {
+     "result": "success",
+     "started": "2026-11-22T13:28:40Z",
+     "duration_seconds": 175,
+     "run_id": 45027664160,
+     "job_id": 137224160946
+    },
+    {
+     "result": "success",
+     "started": "2026-11-21T13:41:09Z",
+     "duration_seconds": 167,
+     "run_id": 44909701886,
+     "job_id": 136863535806
+    }
+   ],
+   "mirror": {
+    "read": true,
+    "current": false,
+    "lag_seconds": 1321351,
+    "targets": [
+     {
+      "target": "powerpc64-base",
+      "repo": "base",
+      "found": true,
+      "current": false,
+      "lag_seconds": 1321351,
+      "age_seconds": 1521980,
+      "ratio_files": 0.9941601779755284,
+      "state": "promoted"
+     },
+     {
+      "target": "powerpc64-base-any",
+      "repo": "base-any",
+      "found": true,
+      "current": true,
+      "lag_seconds": 0,
+      "age_seconds": 2662845,
+      "ratio_files": 1,
+      "state": "promoted"
+     }
+    ]
+   }
+  },
+  {
+   "arch": "ppc64le",
+   "platform": "linux/ppc64le",
+   "pacman_arch": "powerpc64le",
+   "distribution": "ArchPOWER",
+   "homepage": "https://archlinuxpower.org",
+   "aliases": [
+    "ppc64le",
+    "powerpc64le"
+   ],
+   "repos": [
+    "base",
+    "base-any"
+   ],
+   "ghcr": {
+    "state": "published",
+    "error": null,
+    "ref": "ppc64le",
+    "digest": "sha256:71355a5bd6ad36d3dfc5e1764e5e1e7ea1de310e571754ea930ff83caf3174dc",
+    "image_digest": "sha256:308e3a0070fc2fe8e3c4b110aaece4f5ea0902c4f37d8c9e89d4e8e74cbeab7d",
+    "created": "2026-12-12T08:55:33Z",
+    "version": "2026.12.12",
+    "revision": "da982523c1a4924c4ff1c9e489447a67c68e34c9",
+    "size": 202343799,
+    "layers": 4,
+    "rolling": {
+     "ppc64le": "sha256:71355a5bd6ad36d3dfc5e1764e5e1e7ea1de310e571754ea930ff83caf3174dc",
+     "powerpc64le": "sha256:71355a5bd6ad36d3dfc5e1764e5e1e7ea1de310e571754ea930ff83caf3174dc"
+    },
+    "tags": {
+     "rolling": 2,
+     "dated": 134,
+     "anchor": 4,
+     "total": 140
+    },
+    "newest_dated": "2026.12.12"
+   },
+   "hub": {
+    "state": "published",
+    "error": null,
+    "match": true,
+    "rolling": {
+     "ppc64le": "sha256:71355a5bd6ad36d3dfc5e1764e5e1e7ea1de310e571754ea930ff83caf3174dc",
+     "powerpc64le": "sha256:71355a5bd6ad36d3dfc5e1764e5e1e7ea1de310e571754ea930ff83caf3174dc"
+    },
+    "tags": {
+     "rolling": 2,
+     "dated": 134,
+     "anchor": 4,
+     "total": 140
+    },
+    "newest_dated": "2026.12.12"
+   },
+   "parity": {
+    "tags": 140,
+    "same": 140,
+    "unknown": 0,
+    "ratio": 1
+   },
+   "age_seconds": 601,
+   "in_latest": true,
+   "latest_current": true,
+   "evidence": {
+    "digest": "sha256:71355a5bd6ad36d3dfc5e1764e5e1e7ea1de310e571754ea930ff83caf3174dc",
+    "packages": 141,
+    "bytes": 173097536,
+    "installed_bytes": 634536013,
+    "anchor": "7.1.0.r9.g54d9411-2.5",
+    "built": "2026-12-12T08:55:33Z",
+    "source_commit": "da982523c1a4924c4ff1c9e489447a67c68e34c9",
+    "version_id": "2026.12.12",
+    "source": "artifact",
+    "run_id": 48954858138,
+    "matches": true,
+    "error": null
+   },
+   "build": {
+    "job_id": 150570407842,
+    "result": "success",
+    "started": "2026-12-12T08:55:39Z",
+    "completed": "2026-12-12T09:00:48Z",
+    "duration_seconds": 309,
+    "run_id": 48954858138,
+    "run_url": "https://github.com/pkgforge-dev/docker-archlinux/actions/runs/48954858138",
+    "job_url": "https://github.com/pkgforge-dev/docker-archlinux/actions/runs/48954858138/job/150570407842",
+    "event": "schedule",
+    "head_sha": "da982523c1a4924c4ff1c9e489447a67c68e34c9"
+   },
+   "builds": [
+    {
+     "result": "success",
+     "started": "2026-12-12T08:55:39Z",
+     "duration_seconds": 309,
+     "run_id": 48954858138,
+     "job_id": 150570407842
+    },
+    {
+     "result": "success",
+     "started": "2026-12-11T08:38:00Z",
+     "duration_seconds": 220,
+     "run_id": 48746544926,
+     "job_id": 149851576224
+    },
+    {
+     "result": "success",
+     "started": "2026-12-10T07:03:58Z",
+     "duration_seconds": 268,
+     "run_id": 48492444223,
+     "job_id": 148966471300
+    },
+    {
+     "result": "success",
+     "started": "2026-12-09T02:51:41Z",
+     "duration_seconds": 300,
+     "run_id": 48216384904,
+     "job_id": 148005253678
+    },
+    {
+     "result": "success",
+     "started": "2026-12-08T05:45:28Z",
+     "duration_seconds": 276,
+     "run_id": 47996713327,
+     "job_id": 147241817506
+    },
+    {
+     "result": "success",
+     "started": "2026-12-07T17:19:59Z",
+     "duration_seconds": 318,
+     "run_id": 47877368770,
+     "job_id": 146832799714
+    },
+    {
+     "result": "success",
+     "started": "2026-12-06T14:33:54Z",
+     "duration_seconds": 232,
+     "run_id": 47661574448,
+     "job_id": 146120123397
+    },
+    {
+     "result": "success",
+     "started": "2026-12-05T00:01:23Z",
+     "duration_seconds": 324,
+     "run_id": 47451239239,
+     "job_id": 145453318867
+    },
+    {
+     "result": "success",
+     "started": "2026-12-04T06:09:39Z",
+     "duration_seconds": 283,
+     "run_id": 47279012628,
+     "job_id": 144859796462
+    },
+    {
+     "result": "success",
+     "started": "2026-12-03T05:21:07Z",
+     "duration_seconds": 314,
+     "run_id": 47041915923,
+     "job_id": 144032161645
+    },
+    {
+     "result": "success",
+     "started": "2026-12-02T00:03:13Z",
+     "duration_seconds": 243,
+     "run_id": 46775414274,
+     "job_id": 143099558334
+    },
+    {
+     "result": "success",
+     "started": "2026-12-01T07:51:40Z",
+     "duration_seconds": 261,
+     "run_id": 46601831214,
+     "job_id": 142484799032
+    },
+    {
+     "result": "success",
+     "started": "2026-11-30T17:12:01Z",
+     "duration_seconds": 366,
+     "run_id": 46470564582,
+     "job_id": 142031036458
+    },
+    {
+     "result": "success",
+     "started": "2026-11-29T14:26:46Z",
+     "duration_seconds": 310,
+     "run_id": 46272768898,
+     "job_id": 141377188461
+    },
+    {
+     "result": "success",
+     "started": "2026-11-28T00:38:37Z",
+     "duration_seconds": 194,
+     "run_id": 46088961884,
+     "job_id": 140805160221
+    },
+    {
+     "result": "success",
+     "started": "2026-11-27T01:06:03Z",
+     "duration_seconds": 223,
+     "run_id": 45920583690,
+     "job_id": 140250151105
+    },
+    {
+     "result": "success",
+     "started": "2026-11-26T01:05:29Z",
+     "duration_seconds": 220,
+     "run_id": 45733308465,
+     "job_id": 139620461305
+    },
+    {
+     "result": "success",
+     "started": "2026-11-25T01:30:02Z",
+     "duration_seconds": 231,
+     "run_id": 45526160114,
+     "job_id": 138910021889
+    },
+    {
+     "result": "success",
+     "started": "2026-11-24T03:25:46Z",
+     "duration_seconds": 245,
+     "run_id": 45319421202,
+     "job_id": 138194121660
+    },
+    {
+     "result": "success",
+     "started": "2026-11-23T16:14:24Z",
+     "duration_seconds": 289,
+     "run_id": 45214190660,
+     "job_id": 137830870757
+    },
+    {
+     "result": "success",
+     "started": "2026-11-22T13:28:40Z",
+     "duration_seconds": 280,
+     "run_id": 45027664160,
+     "job_id": 137224160953
+    },
+    {
+     "result": "success",
+     "started": "2026-11-21T13:40:53Z",
+     "duration_seconds": 295,
+     "run_id": 44909701886,
+     "job_id": 136863535852
+    }
+   ],
+   "mirror": {
+    "read": true,
+    "current": false,
+    "lag_seconds": 1321355,
+    "targets": [
+     {
+      "target": "powerpc64le-base",
+      "repo": "base",
+      "found": true,
+      "current": false,
+      "lag_seconds": 1321355,
+      "age_seconds": 1521980,
+      "ratio_files": 0.9939457752040011,
+      "state": "promoted"
+     },
+     {
+      "target": "powerpc64le-base-any",
+      "repo": "base-any",
+      "found": true,
+      "current": true,
+      "lag_seconds": 0,
+      "age_seconds": 2662845,
+      "ratio_files": 1,
+      "state": "promoted"
+     }
+    ]
+   }
+  },
+  {
+   "arch": "riscv64",
+   "platform": "linux/riscv64",
+   "pacman_arch": "riscv64",
+   "distribution": "Arch Linux RISC-V",
+   "homepage": "https://archriscv.felixc.at",
+   "aliases": [
+    "riscv64"
+   ],
+   "repos": [
+    "core",
+    "extra"
+   ],
+   "ghcr": {
+    "state": "published",
+    "error": null,
+    "ref": "riscv64",
+    "digest": "sha256:dc6972ef6bafac8308a0aabc7491a7e173e4e9d1089145d114a43cd2222157d4",
+    "image_digest": "sha256:31ab678314752254a1fc872eaaac6e38842f8ed4c16404a1d74e4777e050f93a",
+    "created": "2026-12-12T08:55:33Z",
+    "version": "2026.12.12",
+    "revision": "da982523c1a4924c4ff1c9e489447a67c68e34c9",
+    "size": 222744644,
+    "layers": 4,
+    "rolling": {
+     "riscv64": "sha256:dc6972ef6bafac8308a0aabc7491a7e173e4e9d1089145d114a43cd2222157d4"
+    },
+    "tags": {
+     "rolling": 1,
+     "dated": 71,
+     "anchor": 4,
+     "total": 76
+    },
+    "newest_dated": "2026.12.12"
+   },
+   "hub": {
+    "state": "published",
+    "error": null,
+    "match": true,
+    "rolling": {
+     "riscv64": "sha256:dc6972ef6bafac8308a0aabc7491a7e173e4e9d1089145d114a43cd2222157d4"
+    },
+    "tags": {
+     "rolling": 1,
+     "dated": 71,
+     "anchor": 4,
+     "total": 76
+    },
+    "newest_dated": "2026.12.12"
+   },
+   "parity": {
+    "tags": 76,
+    "same": 76,
+    "unknown": 0,
+    "ratio": 1
+   },
+   "age_seconds": 601,
+   "in_latest": true,
+   "latest_current": true,
+   "evidence": {
+    "digest": "sha256:dc6972ef6bafac8308a0aabc7491a7e173e4e9d1089145d114a43cd2222157d4",
+    "packages": 135,
+    "bytes": 143574862,
+    "installed_bytes": 673110274,
+    "anchor": "7.1.0.r9.g54d9411-4.1",
+    "built": "2026-12-12T08:55:33Z",
+    "source_commit": "da982523c1a4924c4ff1c9e489447a67c68e34c9",
+    "version_id": "2026.12.12",
+    "source": "artifact",
+    "run_id": 48954858138,
+    "matches": true,
+    "error": null
+   },
+   "build": {
+    "job_id": 150570407824,
+    "result": "success",
+    "started": "2026-12-12T08:55:38Z",
+    "completed": "2026-12-12T09:01:53Z",
+    "duration_seconds": 375,
+    "run_id": 48954858138,
+    "run_url": "https://github.com/pkgforge-dev/docker-archlinux/actions/runs/48954858138",
+    "job_url": "https://github.com/pkgforge-dev/docker-archlinux/actions/runs/48954858138/job/150570407824",
+    "event": "schedule",
+    "head_sha": "da982523c1a4924c4ff1c9e489447a67c68e34c9"
+   },
+   "builds": [
+    {
+     "result": "success",
+     "started": "2026-12-12T08:55:38Z",
+     "duration_seconds": 375,
+     "run_id": 48954858138,
+     "job_id": 150570407824
+    },
+    {
+     "result": "success",
+     "started": "2026-12-11T08:38:01Z",
+     "duration_seconds": 390,
+     "run_id": 48746544926,
+     "job_id": 149851576289
+    },
+    {
+     "result": "success",
+     "started": "2026-12-10T07:03:58Z",
+     "duration_seconds": 342,
+     "run_id": 48492444223,
+     "job_id": 148966471346
+    },
+    {
+     "result": "success",
+     "started": "2026-12-09T02:51:40Z",
+     "duration_seconds": 346,
+     "run_id": 48216384904,
+     "job_id": 148005253776
+    },
+    {
+     "result": "success",
+     "started": "2026-12-08T05:45:28Z",
+     "duration_seconds": 318,
+     "run_id": 47996713327,
+     "job_id": 147241817463
+    },
+    {
+     "result": "success",
+     "started": "2026-12-07T17:19:59Z",
+     "duration_seconds": 373,
+     "run_id": 47877368770,
+     "job_id": 146832799712
+    },
+    {
+     "result": "success",
+     "started": "2026-12-06T14:33:54Z",
+     "duration_seconds": 349,
+     "run_id": 47661574448,
+     "job_id": 146120123500
+    },
+    {
+     "result": "success",
+     "started": "2026-12-05T00:01:23Z",
+     "duration_seconds": 349,
+     "run_id": 47451239239,
+     "job_id": 145453318944
+    },
+    {
+     "result": "success",
+     "started": "2026-12-04T06:08:41Z",
+     "duration_seconds": 298,
+     "run_id": 47279012628,
+     "job_id": 144859796277
+    },
+    {
+     "result": "success",
+     "started": "2026-12-03T05:21:06Z",
+     "duration_seconds": 331,
+     "run_id": 47041915923,
+     "job_id": 144032161694
+    },
+    {
+     "result": "success",
+     "started": "2026-12-02T00:03:13Z",
+     "duration_seconds": 300,
+     "run_id": 46775414274,
+     "job_id": 143099558397
+    },
+    {
+     "result": "success",
+     "started": "2026-12-01T07:51:40Z",
+     "duration_seconds": 269,
+     "run_id": 46601831214,
+     "job_id": 142484799062
+    },
+    {
+     "result": "success",
+     "started": "2026-11-30T17:12:01Z",
+     "duration_seconds": 347,
+     "run_id": 46470564582,
+     "job_id": 142031036474
+    },
+    {
+     "result": "success",
+     "started": "2026-11-29T14:26:33Z",
+     "duration_seconds": 333,
+     "run_id": 46272768898,
+     "job_id": 141377188450
+    },
+    {
+     "result": "success",
+     "started": "2026-11-28T00:38:38Z",
+     "duration_seconds": 366,
+     "run_id": 46088961884,
+     "job_id": 140805160210
+    },
+    {
+     "result": "success",
+     "started": "2026-11-27T01:06:03Z",
+     "duration_seconds": 330,
+     "run_id": 45920583690,
+     "job_id": 140250151117
+    },
+    {
+     "result": "success",
+     "started": "2026-11-26T01:05:29Z",
+     "duration_seconds": 346,
+     "run_id": 45733308465,
+     "job_id": 139620461303
+    },
+    {
+     "result": "success",
+     "started": "2026-11-25T01:30:03Z",
+     "duration_seconds": 377,
+     "run_id": 45526160114,
+     "job_id": 138910021831
+    },
+    {
+     "result": "success",
+     "started": "2026-11-24T03:25:46Z",
+     "duration_seconds": 286,
+     "run_id": 45319421202,
+     "job_id": 138194121639
+    },
+    {
+     "result": "success",
+     "started": "2026-11-23T16:14:24Z",
+     "duration_seconds": 408,
+     "run_id": 45214190660,
+     "job_id": 137830870517
+    },
+    {
+     "result": "success",
+     "started": "2026-11-22T13:28:40Z",
+     "duration_seconds": 393,
+     "run_id": 45027664160,
+     "job_id": 137224160929
+    },
+    {
+     "result": "success",
+     "started": "2026-11-21T13:41:28Z",
+     "duration_seconds": 327,
+     "run_id": 44909701886,
+     "job_id": 136863535860
+    }
+   ],
+   "mirror": {
+    "read": true,
+    "current": true,
+    "lag_seconds": 0,
+    "targets": [
+     {
+      "target": "riscv64-core",
+      "repo": "core",
+      "found": true,
+      "current": true,
+      "lag_seconds": 0,
+      "age_seconds": 394,
+      "ratio_files": 1,
+      "state": "promoted"
+     },
+     {
+      "target": "riscv64-extra",
+      "repo": "extra",
+      "found": true,
+      "current": true,
+      "lag_seconds": 0,
+      "age_seconds": 394,
+      "ratio_files": 1,
+      "state": "promoted"
+     }
+    ]
+   }
+  }
+ ]
+}
