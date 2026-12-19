@@ -1,0 +1,1137 @@
+{
+  "image": "ghcr.io/pkgforge-dev/archlinux@sha256:8c88a96cdb0177dc6dab9145c3e9836d9ac23f261178a61efcc93854873e966f",
+  "platform": "linux/ppc64",
+  "digest": "sha256:8c88a96cdb0177dc6dab9145c3e9836d9ac23f261178a61efcc93854873e966f",
+  "built": "2026-12-19T10:54:17Z",
+  "source_commit": "00c300bef5199d8f74e5c961b2856d2dfddd7ed3",
+  "version_id": "2026.12.19",
+  "architecture": "powerpc64",
+  "docker_architecture": "ppc64",
+  "anchor": {
+    "name": "pacman",
+    "version": "7.1.0.r9.g54d9411-4"
+  },
+  "packages": [
+    {
+      "name": "acl",
+      "version": "2.4.0-1",
+      "size": 168145,
+      "installed_size": 496720,
+      "sha256": "386444d930a03e526d34e2c7434930dd8ad12f971809443753305b6dd872b161",
+      "released": "2026-07-17"
+    },
+    {
+      "name": "archpower-keyring",
+      "version": "20260408-1",
+      "size": 28621,
+      "installed_size": 4330,
+      "sha256": "2f3ebb1a9234775e9244bf45ae1121a20bdbe7d27efbd440a3da172a2baf6241",
+      "released": "2026-04-08"
+    },
+    {
+      "name": "attr",
+      "version": "2.6.0-1",
+      "size": 85108,
+      "installed_size": 412190,
+      "sha256": "9af09fbf4e9a6d60f5b4badad8abec93867edda483df04038819b4064c556184",
+      "released": "2026-07-17"
+    },
+    {
+      "name": "audit",
+      "version": "4.2.1-1",
+      "size": 496050,
+      "installed_size": 1585322,
+      "sha256": "474dd8ace996ecd978a9142557ddead9c49b0b4fd72592a0960d8a7501c472d8",
+      "released": "2026-10-28"
+    },
+    {
+      "name": "base",
+      "version": "4-4.2",
+      "size": 2752,
+      "installed_size": 0,
+      "sha256": "0ab58eba4b76225de0700c246cf4425e1148709c4a660370b3960959a5121d92",
+      "released": "2026-03-01"
+    },
+    {
+      "name": "bash",
+      "version": "5.3.20-1",
+      "size": 2532753,
+      "installed_size": 12416049,
+      "sha256": "da255a16101ef2d205855f89e76e1559d0fb841fac857c6d573f40ca99cb71c6",
+      "released": "2026-10-27"
+    },
+    {
+      "name": "binutils",
+      "version": "2.47-4",
+      "size": 11717372,
+      "installed_size": 43283562,
+      "sha256": "491e614c4d1d7c277e6d39ac95e679e8b137063d864155596448d5cb4c6e8b95",
+      "released": "2026-09-09"
+    },
+    {
+      "name": "brotli",
+      "version": "1.2.1-1",
+      "size": 549667,
+      "installed_size": 1258613,
+      "sha256": "767f1ae90d5e02af440c45c891c05a989806899a77bfeeddfef98664955b661c",
+      "released": "2026-10-26"
+    },
+    {
+      "name": "bzip2",
+      "version": "1.0.8-6",
+      "size": 78701,
+      "installed_size": 291767,
+      "sha256": "e30abcdc0b04ba2b952830bb2ef302ee60e61eaf346b21ab0cc0fe51c907abab",
+      "released": "2023-01-16"
+    },
+    {
+      "name": "ca-certificates",
+      "version": "20240618-1.1",
+      "size": 2619,
+      "installed_size": 0,
+      "sha256": "3f7362b7efe5807828992b468959b6a52663599872b243830708645300e26d2c",
+      "released": "2024-10-11"
+    },
+    {
+      "name": "ca-certificates-mozilla",
+      "version": "3.135-1",
+      "size": 415936,
+      "installed_size": 1029619,
+      "sha256": "1856136694e70004dbaee136d541de5e879338afaffea4894837ea1c53b62f6e",
+      "released": "2026-12-14"
+    },
+    {
+      "name": "ca-certificates-utils",
+      "version": "20240618-1.1",
+      "size": 12232,
+      "installed_size": 13957,
+      "sha256": "0d62a801d874c20a43aac24b62207cc7cbb461f91cf95d3ef73a1edc5c94d017",
+      "released": "2024-10-11"
+    },
+    {
+      "name": "coreutils",
+      "version": "9.12-3",
+      "size": 4378966,
+      "installed_size": 21952834,
+      "sha256": "90588f1feb39527cde4f144294bf741d9044d184d0ac47496f8b46377159c53f",
+      "released": "2026-11-02"
+    },
+    {
+      "name": "cryptsetup",
+      "version": "2.8.8-2",
+      "size": 1096151,
+      "installed_size": 3969426,
+      "sha256": "9e48efd16bdc840a05f1b1c88e47cb36ba389e29acbcf1d0584a9a0eea5096ce",
+      "released": "2026-11-02"
+    },
+    {
+      "name": "curl",
+      "version": "8.23.0-2",
+      "size": 1573842,
+      "installed_size": 2708341,
+      "sha256": "377e38acdbdce548e1b32e54356e3dcfc3646d1bb018b8bde9cf968937d57442",
+      "released": "2026-10-28"
+    },
+    {
+      "name": "dbus",
+      "version": "1.16.2-2",
+      "size": 459786,
+      "installed_size": 1655321,
+      "sha256": "83ef224363cfe7c3e8ba69984b8d346598f2f77b90040cf8e89dc96dd4ec8b82",
+      "released": "2026-11-02"
+    },
+    {
+      "name": "dbus-broker",
+      "version": "37-3",
+      "size": 184839,
+      "installed_size": 476691,
+      "sha256": "e9115dc3ec83b5fe4a7d1523bb50f96c140ec369550776de8cd13e73537d855b",
+      "released": "2026-04-10"
+    },
+    {
+      "name": "dbus-broker-units",
+      "version": "37-3",
+      "size": 2980,
+      "installed_size": 0,
+      "sha256": "06706a5f4e69ac488317a43ddc0991042e3a66d57eb992be81e5676c25d0593d",
+      "released": "2026-04-10"
+    },
+    {
+      "name": "dbus-units",
+      "version": "37-3",
+      "size": 2696,
+      "installed_size": 0,
+      "sha256": "7a5707cd7a6829b74bfd017d4a56e160a4a6ca390ddbe9361fb10b5ce3495b13",
+      "released": "2026-04-10"
+    },
+    {
+      "name": "device-mapper",
+      "version": "2.03.43-2",
+      "size": 392518,
+      "installed_size": 1076034,
+      "sha256": "50af7abea973aa46f8410755da456b84f4b57734892d8b1c05d8e25ebb3caf33",
+      "released": "2026-10-21"
+    },
+    {
+      "name": "diffutils",
+      "version": "3.12-2",
+      "size": 417683,
+      "installed_size": 1696441,
+      "sha256": "b6f71e43021efa819a3c976bb3b1a4e70035bd87e9458f3d00d8a2e8e9d69696",
+      "released": "2025-05-26"
+    },
+    {
+      "name": "e2fsprogs",
+      "version": "1.47.4-1",
+      "size": 1721944,
+      "installed_size": 6733863,
+      "sha256": "8e1a36e45c1abb71b8433cebac51727628543930c859810c32a7ec47a5cef3c3",
+      "released": "2026-04-16"
+    },
+    {
+      "name": "expat",
+      "version": "2.11.0-1",
+      "size": 179130,
+      "installed_size": 676360,
+      "sha256": "ab12aa1e569994fc03bc508ad2a556d51be3a03d681e2a7cdaa7456ff8ba0150",
+      "released": "2026-12-19"
+    },
+    {
+      "name": "file",
+      "version": "5.48-1",
+      "size": 559693,
+      "installed_size": 11156042,
+      "sha256": "467957ecd61de9ed59f5b7200c98961d039f49ecd8bd04a50c9712dca97ef3c2",
+      "released": "2026-08-12"
+    },
+    {
+      "name": "filesystem",
+      "version": "2025.10.12-1",
+      "size": 10295,
+      "installed_size": 10456,
+      "sha256": "cb907d0c422be8fda5f94484697703facf21b2d1980b7fdfe1ba60e45d6725d6",
+      "released": "2025-11-07"
+    },
+    {
+      "name": "findutils",
+      "version": "4.11.0-1",
+      "size": 634097,
+      "installed_size": 2087932,
+      "sha256": "b8fed898e177af406631cd9fd932c4cb6a8028a478c800e39ed9b4222815182c",
+      "released": "2026-08-08"
+    },
+    {
+      "name": "gawk",
+      "version": "5.4.2-1",
+      "size": 1779622,
+      "installed_size": 5352686,
+      "sha256": "95e2dba005bf5bec02e6ba510cc1e8b07cba4a92473aab7ef2756739e0d54456",
+      "released": "2026-12-18"
+    },
+    {
+      "name": "gcc-libs",
+      "version": "16.2.1+r23+gd564253eb6c8-2.1",
+      "size": 3067,
+      "installed_size": 0,
+      "sha256": "a6dd47b539558300c5291da9c531e25c4d7df5c8435b108cd0c30615ece601e5",
+      "released": "2026-09-24"
+    },
+    {
+      "name": "gdbm",
+      "version": "1.26-2",
+      "size": 312906,
+      "installed_size": 1014692,
+      "sha256": "52a7823bbb7f18fbb509e4577e7f0b5d365b5a3ed8a7374e23e1b824ae26f170",
+      "released": "2026-02-01"
+    },
+    {
+      "name": "gettext",
+      "version": "1.0-2",
+      "size": 4141892,
+      "installed_size": 23382615,
+      "sha256": "20a83ff8e10f61996fbef05e1aa61f54bef26049e05937b31efc62fe627d523d",
+      "released": "2026-04-10"
+    },
+    {
+      "name": "glib2",
+      "version": "2.90.1-1",
+      "size": 8449006,
+      "installed_size": 43562834,
+      "sha256": "9caffde5437b8f8318e110dbc389a0ffaac3a5f2b8b0254cb574efbeac019b91",
+      "released": "2026-11-02"
+    },
+    {
+      "name": "glibc",
+      "version": "2.44+r95+ga19add984c22-1",
+      "size": 14123778,
+      "installed_size": 60811848,
+      "sha256": "0a9ed1e810ed4d70a285f586a5089cf02a8469b05a816d6e585e6f982fd5d1eb",
+      "released": "2026-12-09"
+    },
+    {
+      "name": "gmp",
+      "version": "6.3.0-3",
+      "size": 506289,
+      "installed_size": 1077290,
+      "sha256": "b79e4d755c168b29e42ae1343b10c2f40f58ebb1b747b67b0bdb6cca5184578c",
+      "released": "2026-04-09"
+    },
+    {
+      "name": "gnulib-l10n",
+      "version": "20241231-1",
+      "size": 151717,
+      "installed_size": 644166,
+      "sha256": "993b11f3c23e03085a239d66af477ce01ce2904b04d8cfc41a181a6bdb56cde2",
+      "released": "2025-02-03"
+    },
+    {
+      "name": "gnupg",
+      "version": "2.4.9-4",
+      "size": 4045060,
+      "installed_size": 12487068,
+      "sha256": "0b78cfba58a6dc331a09904fd62487e568697a69b7f8341b049b6cebe4203f42",
+      "released": "2026-11-22"
+    },
+    {
+      "name": "gnutls",
+      "version": "3.8.13-3",
+      "size": 2442104,
+      "installed_size": 9289734,
+      "sha256": "a97f98935eb1dd8371a28843266b3ae5cb97ec86e6390bad6c1f785e260bb95f",
+      "released": "2026-10-27"
+    },
+    {
+      "name": "gpgme",
+      "version": "2.3.1-1.1",
+      "size": 401139,
+      "installed_size": 1091732,
+      "sha256": "db98e3e3888fd33df250333ca018fad1f5c26b348558ae92544a6554f6ec1d01",
+      "released": "2026-11-22"
+    },
+    {
+      "name": "grep",
+      "version": "3.12-2",
+      "size": 286661,
+      "installed_size": 962272,
+      "sha256": "1f3262c20e7c8d0fe94b701655c05742f75f4201b50cf356f5361cc8fff5a870",
+      "released": "2025-05-28"
+    },
+    {
+      "name": "gzip",
+      "version": "1.15-1",
+      "size": 106052,
+      "installed_size": 199105,
+      "sha256": "3445e63089905c93482fea8a1b90f5b38f04f65623e2789bf1bc85b74dea2da4",
+      "released": "2026-10-27"
+    },
+    {
+      "name": "hwdata",
+      "version": "0.412-1",
+      "size": 2343218,
+      "installed_size": 10565629,
+      "sha256": "fd198d94e1e6cbac67dfe485a2878b796d43b723cb2eb801ec1b02296d0e4895",
+      "released": "2026-11-09"
+    },
+    {
+      "name": "iana-etc",
+      "version": "20260617-1",
+      "size": 544868,
+      "installed_size": 4213221,
+      "sha256": "6fc54d682f5ea931fd0d150d4b2a6242e48ecd27873a219bc284969b81a4a8f6",
+      "released": "2026-07-20"
+    },
+    {
+      "name": "icu",
+      "version": "78.3-1",
+      "size": 16112236,
+      "installed_size": 47411031,
+      "sha256": "d53fbeec217256a7d6bbf699cc20abe1ee3c3b224277dd1097d1ee711c6aaf88",
+      "released": "2026-04-09"
+    },
+    {
+      "name": "iproute2",
+      "version": "7.3.0-1",
+      "size": 1579779,
+      "installed_size": 4284201,
+      "sha256": "0cef5ce774cdebe2ea1ba5c04bbd2811d82f95398fbdb6953d39e637b52bc7d4",
+      "released": "2026-10-27"
+    },
+    {
+      "name": "iptables",
+      "version": "1:1.8.13-1",
+      "size": 590023,
+      "installed_size": 8920351,
+      "sha256": "2e43d41db5d40fa4d17057884cb97a0cdf3a0035d0d78ea93a007acc845d1757",
+      "released": "2026-06-19"
+    },
+    {
+      "name": "iputils",
+      "version": "20250605-1",
+      "size": 171748,
+      "installed_size": 874223,
+      "sha256": "91546631f35e5ace3c58b40fc1bd64f49ed296f4dc19dab2cf59792bd4763cae",
+      "released": "2025-09-02"
+    },
+    {
+      "name": "jansson",
+      "version": "2.15.1-1",
+      "size": 123932,
+      "installed_size": 357443,
+      "sha256": "0e8d0f4405645db9542edb31e17b58cecd084ef5afdf2bd9e4b0296b12090de5",
+      "released": "2026-08-02"
+    },
+    {
+      "name": "json-c",
+      "version": "0.19-1",
+      "size": 78585,
+      "installed_size": 252410,
+      "sha256": "454578a628f72c6799369119a992d3a79a63ac0cde6024c4d6209770811b94bd",
+      "released": "2026-07-17"
+    },
+    {
+      "name": "kbd",
+      "version": "2.10.0-1",
+      "size": 1482975,
+      "installed_size": 5045657,
+      "sha256": "5b057d4ae4c3f188167f4cc3caabdeed7bfbe7a71c1d4cbfa125b9f307925a52",
+      "released": "2026-09-01"
+    },
+    {
+      "name": "keyutils",
+      "version": "1.6.3-4",
+      "size": 117528,
+      "installed_size": 342281,
+      "sha256": "6098a12a36fc0242756983994559fc2f26d84f095e1ced017a00ae075fd27f41",
+      "released": "2026-08-02"
+    },
+    {
+      "name": "kmod",
+      "version": "34.2-2",
+      "size": 169019,
+      "installed_size": 408175,
+      "sha256": "8b2d7da3e3b80b19ae2afd186fb3e1160f106953349cbc493c4b5097aa1b322e",
+      "released": "2026-11-07"
+    },
+    {
+      "name": "krb5",
+      "version": "1.22.2-2",
+      "size": 1893083,
+      "installed_size": 7182242,
+      "sha256": "8d370d120d0e758dca8c37e5109a8301c2407a4e5cf2c8fbf51f5af8cf1c62f3",
+      "released": "2026-10-27"
+    },
+    {
+      "name": "leancrypto",
+      "version": "1.9.1-1",
+      "size": 2728814,
+      "installed_size": 6467752,
+      "sha256": "3f32c0ca722394b351c3701e78e8330c1dc3d6975a29f58794bb41834e0798a8",
+      "released": "2026-10-27"
+    },
+    {
+      "name": "libarchive",
+      "version": "3.8.10-2",
+      "size": 748002,
+      "installed_size": 1747907,
+      "sha256": "c4921cdd6ac25ff439a208c49266bb863295ba571f1d1ec68a7693236fbf59ef",
+      "released": "2026-10-28"
+    },
+    {
+      "name": "libasan",
+      "version": "16.2.1+r23+gd564253eb6c8-2.1",
+      "size": 635441,
+      "installed_size": 2244148,
+      "sha256": "e925be64958dbc8b592bfd0007f1724badaede0d9c5664ac591e59c46dd3016b",
+      "released": "2026-09-24"
+    },
+    {
+      "name": "libassuan",
+      "version": "3.0.1-1",
+      "size": 133120,
+      "installed_size": 298829,
+      "sha256": "f2d5bed50974656d25b74ed054acc1fa03932acca8706cc35d84b3643bd54c83",
+      "released": "2024-09-23"
+    },
+    {
+      "name": "libatomic",
+      "version": "16.2.1+r23+gd564253eb6c8-2.1",
+      "size": 16913,
+      "installed_size": 70836,
+      "sha256": "c576ef0fab754fe9316b57579d530518a4c21b850610edb9478a72e11ab25544",
+      "released": "2026-09-24"
+    },
+    {
+      "name": "libbpf",
+      "version": "1.8.0-1",
+      "size": 379972,
+      "installed_size": 1032166,
+      "sha256": "35729aca1760ca7d258912d3cb052d3e20edf67c5df55c2a06bceba2b10cb597",
+      "released": "2026-10-27"
+    },
+    {
+      "name": "libcap",
+      "version": "2.78-1",
+      "size": 239560,
+      "installed_size": 1055448,
+      "sha256": "31f18a2209ca2d247e45a814b23be9b2dbedbc1a71ac1bffc04d18377b77fc70",
+      "released": "2026-04-09"
+    },
+    {
+      "name": "libcap-ng",
+      "version": "0.9.6-1",
+      "size": 86348,
+      "installed_size": 366148,
+      "sha256": "b478c4f628ca95bdf7a7a5a8893bc3492616da8331a8ac58baaaee07ea26ff99",
+      "released": "2026-10-28"
+    },
+    {
+      "name": "libelf",
+      "version": "0.197-1",
+      "size": 966740,
+      "installed_size": 3757396,
+      "sha256": "af0f70563c1090255d55a5c50633c369ab475e09627ad91a3fc24260d4986c4c",
+      "released": "2026-10-20"
+    },
+    {
+      "name": "libevent",
+      "version": "2.1.13-3",
+      "size": 364475,
+      "installed_size": 1575850,
+      "sha256": "26b9a454260befc8695dab74d63d9be890251462698188a2b531659c7a2af8ae",
+      "released": "2026-11-02"
+    },
+    {
+      "name": "libffi",
+      "version": "3.8.0-1",
+      "size": 64046,
+      "installed_size": 133685,
+      "sha256": "b79d40e713268390a41946e45870a4d9cbcbd2a6632c5220ae1b87ec5b068b9c",
+      "released": "2026-10-27"
+    },
+    {
+      "name": "libgcc",
+      "version": "16.2.1+r23+gd564253eb6c8-2.1",
+      "size": 52041,
+      "installed_size": 136588,
+      "sha256": "810364030e74c616d2fdf5dd7bdf02e0a1b7d21603687c8ac6927e4dcacbcdc9",
+      "released": "2026-09-24"
+    },
+    {
+      "name": "libgcrypt",
+      "version": "1.12.4-1",
+      "size": 824542,
+      "installed_size": 1831323,
+      "sha256": "6c59bbfa621b92e2bc6bd33c7be7b13ee1b6737b549639761615fad545bf209c",
+      "released": "2026-11-06"
+    },
+    {
+      "name": "libgfortran",
+      "version": "16.2.1+r23+gd564253eb6c8-2.1",
+      "size": 673717,
+      "installed_size": 2562284,
+      "sha256": "0938203297bbed8f6875fd16c82bade23537fb1bf2bc8884b16ff772e266af59",
+      "released": "2026-09-24"
+    },
+    {
+      "name": "libgomp",
+      "version": "16.2.1+r23+gd564253eb6c8-2.1",
+      "size": 280677,
+      "installed_size": 545617,
+      "sha256": "e3c81b01d15fdbc9e9677bad7b210f89ed4462dce8d2dfb6aeb5a43fcb1e9a0f",
+      "released": "2026-09-24"
+    },
+    {
+      "name": "libgpg-error",
+      "version": "1.61-1",
+      "size": 345777,
+      "installed_size": 1334292,
+      "sha256": "6984646055818a9100f94755ed22bf066a2cd859ebb0bacac67507b4bad28dde",
+      "released": "2026-06-15"
+    },
+    {
+      "name": "libidn2",
+      "version": "2.3.8-1",
+      "size": 164307,
+      "installed_size": 425408,
+      "sha256": "4bf85ec660d77aabd42b8a09da4261b8a7f6acf8cda43c1a5489bbc3a9fe6328",
+      "released": "2026-02-03"
+    },
+    {
+      "name": "libksba",
+      "version": "1.8.1-1",
+      "size": 190347,
+      "installed_size": 458045,
+      "sha256": "f6cb0fe68f6128828e3cd2efcdd2efd09b9c898d4d14c4f36232edbd9a726d07",
+      "released": "2026-11-13"
+    },
+    {
+      "name": "libldap",
+      "version": "2.7.2-3",
+      "size": 357562,
+      "installed_size": 861442,
+      "sha256": "6061b70bf29f1408461ff0db86cd514d156e7386cb5df8688c7ca847e07987a7",
+      "released": "2026-11-02"
+    },
+    {
+      "name": "liblsan",
+      "version": "16.2.1+r23+gd564253eb6c8-2.1",
+      "size": 288226,
+      "installed_size": 671116,
+      "sha256": "fc26b6e1d80f8f48f999b5d79f457cb9e98f19698b5d46a2c98f14399569b94d",
+      "released": "2026-09-24"
+    },
+    {
+      "name": "libmakepkg-dropins",
+      "version": "20-2",
+      "size": 7163,
+      "installed_size": 11493,
+      "sha256": "e76a59cae0a6b181b27b4f23666e9e1cb34af4cec2c654a105b1303196859097",
+      "released": "2026-11-02"
+    },
+    {
+      "name": "libmnl",
+      "version": "1.0.5-2",
+      "size": 15116,
+      "installed_size": 75948,
+      "sha256": "34e87a679f87387ae3af98808f3fc701ce1a19a175d86d2b4046f1a19d248f01",
+      "released": "2024-04-09"
+    },
+    {
+      "name": "libnetfilter_conntrack",
+      "version": "1.1.1-1",
+      "size": 69572,
+      "installed_size": 237673,
+      "sha256": "b4600e2185b5b181a7affc15457f357c80428239dde13bec5b91c2986d70d0a8",
+      "released": "2026-08-02"
+    },
+    {
+      "name": "libnfnetlink",
+      "version": "1.0.2-2",
+      "size": 22152,
+      "installed_size": 79788,
+      "sha256": "5008b0dcd2e4d557c6d6005891d58888997af37579f1b6e305c43309a4356dab",
+      "released": "2024-04-09"
+    },
+    {
+      "name": "libnftnl",
+      "version": "1.3.2-1",
+      "size": 104663,
+      "installed_size": 384923,
+      "sha256": "e0e4d94f5d0bcb50acbcaef6bff66e6498154d6dc391ef0d238848517ecb26ca",
+      "released": "2026-11-12"
+    },
+    {
+      "name": "libnghttp2",
+      "version": "1.71.0-1",
+      "size": 135734,
+      "installed_size": 511735,
+      "sha256": "f99864580eece5ed59bae52120e5c52280e743233ce463d536eabe68ff56b067",
+      "released": "2026-12-19"
+    },
+    {
+      "name": "libnghttp3",
+      "version": "1.19.0-1",
+      "size": 111246,
+      "installed_size": 331699,
+      "sha256": "b4bb3419df4409c4fbc326d1b904d2c131a40167a104abd1006d111d0e6b1afa",
+      "released": "2026-12-19"
+    },
+    {
+      "name": "libngtcp2",
+      "version": "1.25.0-2",
+      "size": 289831,
+      "installed_size": 916433,
+      "sha256": "845da0705ed6fddcda4389610f1b8a5f61370af581b2723b57b1a4dd741b74c5",
+      "released": "2026-10-28"
+    },
+    {
+      "name": "libnl",
+      "version": "3.12.0-1",
+      "size": 594914,
+      "installed_size": 5726349,
+      "sha256": "8d10c296ebd9b5782fc05d2e7da46559bb3af37ad18ec48df2f79b5e5539db4f",
+      "released": "2026-02-10"
+    },
+    {
+      "name": "libnsl",
+      "version": "2.0.1-2",
+      "size": 28605,
+      "installed_size": 108658,
+      "sha256": "58c0ac062c97f9a6543066121acfe1773586bbce96128dc5ea2594d8a1658d27",
+      "released": "2026-07-17"
+    },
+    {
+      "name": "libobjc",
+      "version": "16.2.1+r23+gd564253eb6c8-2.1",
+      "size": 52518,
+      "installed_size": 139052,
+      "sha256": "34bca534f759154619f3cac296c02385d9ef9ff815e3372a7146ea1a3005af2f",
+      "released": "2026-09-24"
+    },
+    {
+      "name": "libp11-kit",
+      "version": "0.26.5-1",
+      "size": 890694,
+      "installed_size": 4836372,
+      "sha256": "03ea8484f4627179e609967b663db31f8532052815bcf5dc1170ee89eb071959",
+      "released": "2026-11-04"
+    },
+    {
+      "name": "libpcap",
+      "version": "1.11.0-1",
+      "size": 365666,
+      "installed_size": 784029,
+      "sha256": "c1a0e134680a4af555b0ee1ac61d7b9e64264d8cba63f6c7818aa6ad34e86aee",
+      "released": "2026-11-03"
+    },
+    {
+      "name": "libpsl",
+      "version": "0.21.5-2",
+      "size": 100254,
+      "installed_size": 330507,
+      "sha256": "2df7ec3f7df036d5cbdd9eccab5da0e83979754dcd4930eda25e113b0998b803",
+      "released": "2024-06-06"
+    },
+    {
+      "name": "librtas",
+      "version": "2.0.2-2",
+      "size": 75297,
+      "installed_size": 276513,
+      "sha256": "c9a4ec64e217019979c651bbbf22354f71a322a5699e34cf42e907543f2beca5",
+      "released": "2023-01-18"
+    },
+    {
+      "name": "libsasl",
+      "version": "2.1.28-6",
+      "size": 201360,
+      "installed_size": 1052451,
+      "sha256": "cb0e09482469c687db95f21db15030b2bf15911081082d06348e31e645b63862",
+      "released": "2026-11-02"
+    },
+    {
+      "name": "libseccomp",
+      "version": "2.6.0-1",
+      "size": 123704,
+      "installed_size": 390716,
+      "sha256": "009008f341ec671fc05bdc41aff66f74fdefb0ba1b4f7151cde25b7972053f48",
+      "released": "2026-02-09"
+    },
+    {
+      "name": "libsecret",
+      "version": "0.21.8.2-1",
+      "size": 230702,
+      "installed_size": 1288129,
+      "sha256": "70842154ae0362c6bcad0f51d27782bb7ae6ca94c73c6a46bc4be8f40b101c43",
+      "released": "2026-11-07"
+    },
+    {
+      "name": "libssh2",
+      "version": "1.11.1-8",
+      "size": 309510,
+      "installed_size": 592458,
+      "sha256": "29493b63742cd5dacc25770e38c04a94afbf35203bc0385a20dc8f8ce238fc16",
+      "released": "2026-10-27"
+    },
+    {
+      "name": "libstdc++",
+      "version": "16.2.1+r23+gd564253eb6c8-2.1",
+      "size": 1179907,
+      "installed_size": 3546443,
+      "sha256": "6d186c1d1846bd990663029ed3d34014ddb6bbe3425bbd7150d836c920499f64",
+      "released": "2026-09-24"
+    },
+    {
+      "name": "libsysprof-capture",
+      "version": "51.0-1",
+      "size": 70790,
+      "installed_size": 305630,
+      "sha256": "c8ae2b3670f7de3f9d04932104ca3fff52452e5fa3db23b83e2781174dc64b47",
+      "released": "2026-11-14"
+    },
+    {
+      "name": "libtasn1",
+      "version": "4.21.0-1",
+      "size": 156512,
+      "installed_size": 477069,
+      "sha256": "3b45503a4715cddd48b1afef37dc1e1adeabbcbf1b363e6fc37477073c193b61",
+      "released": "2026-02-03"
+    },
+    {
+      "name": "libtirpc",
+      "version": "1.3.8-1",
+      "size": 212903,
+      "installed_size": 523500,
+      "sha256": "b371f433e38554aeb1fd823c3d6c9455d2c4b66e2e34988c6fdf5a6a16145352",
+      "released": "2026-10-28"
+    },
+    {
+      "name": "libtsan",
+      "version": "16.2.1+r23+gd564253eb6c8-2.1",
+      "size": 539457,
+      "installed_size": 1605188,
+      "sha256": "02d102b11dfde580e5cb4df5637671b2056b321d51d3da3da88d9cbf27339d72",
+      "released": "2026-09-24"
+    },
+    {
+      "name": "libubsan",
+      "version": "16.2.1+r23+gd564253eb6c8-2.1",
+      "size": 268256,
+      "installed_size": 605972,
+      "sha256": "7337824556c4ab41fd9d30dafab0f79e3e5fa3b9695bf76c8991231824ac0200",
+      "released": "2026-09-24"
+    },
+    {
+      "name": "libunistring",
+      "version": "1.5-1",
+      "size": 939407,
+      "installed_size": 2974774,
+      "sha256": "bf3d06bd1c2cc9df4f6a3b86b49617f51ab93edf0307c221002226ff768fbae6",
+      "released": "2026-12-19"
+    },
+    {
+      "name": "libusb",
+      "version": "1.0.30-1",
+      "size": 101574,
+      "installed_size": 308232,
+      "sha256": "21e4ad638acf1644468a33801160fd8f4dc387bab1ee7eaf65ecd559e1659892",
+      "released": "2026-07-23"
+    },
+    {
+      "name": "libverto",
+      "version": "0.3.2-6",
+      "size": 24613,
+      "installed_size": 164158,
+      "sha256": "7103af6044fe1a444df5cd3adab157c6affec3edd9315a67f991cc175a28eb5b",
+      "released": "2026-09-07"
+    },
+    {
+      "name": "libxcrypt",
+      "version": "4.5.2-1",
+      "size": 120302,
+      "installed_size": 224353,
+      "sha256": "56662a4ca86b0738d6d7bd1f685402d5288f107399a7ab70e9a97521c3e64162",
+      "released": "2026-02-02"
+    },
+    {
+      "name": "libxml2",
+      "version": "2.15.4-1",
+      "size": 1094813,
+      "installed_size": 3879255,
+      "sha256": "5048606a0a17f4563082315315e053d0f0259ab0dac5c08dcbad66ddc0c52ee0",
+      "released": "2026-10-28"
+    },
+    {
+      "name": "licenses",
+      "version": "20240728-1.1",
+      "size": 136781,
+      "installed_size": 1617309,
+      "sha256": "7955a5668382a43ed7e5585c198799b959598439724418a5d771b2258dfad6ba",
+      "released": "2024-10-13"
+    },
+    {
+      "name": "linux-api-headers",
+      "version": "7.2-1",
+      "size": 1985079,
+      "installed_size": 7288204,
+      "sha256": "b3341e14718d3c818e6350650505efdc3c64f7a530e89842bbfd51ec76342059",
+      "released": "2026-09-09"
+    },
+    {
+      "name": "lmdb",
+      "version": "1.0.0-1",
+      "size": 198248,
+      "installed_size": 830652,
+      "sha256": "353ef413ee95f82ab57b1fd68a47599aad2d3e9efea11b1696fd5f0caa8893d2",
+      "released": "2026-07-17"
+    },
+    {
+      "name": "lz4",
+      "version": "1:1.10.0-2",
+      "size": 245213,
+      "installed_size": 637156,
+      "sha256": "9991c8984082b049b9e0a8eeedd0b641d5da71ce28db3063f11b58994946b88e",
+      "released": "2024-09-22"
+    },
+    {
+      "name": "mkinitcpio",
+      "version": "40-5",
+      "size": 79738,
+      "installed_size": 217336,
+      "sha256": "4dadd6e55a4bf601146e2926ae74c8667c9045e99847580162cb2c6c042478d9",
+      "released": "2026-07-30"
+    },
+    {
+      "name": "mkinitcpio-busybox",
+      "version": "1.36.1-1.2",
+      "size": 361332,
+      "installed_size": 725288,
+      "sha256": "c6aaa5a128a2cecbdd4d5b6a1c61ac432bc80b9f59fbe368bfdd176b1c0c3606",
+      "released": "2026-01-08"
+    },
+    {
+      "name": "mpfr",
+      "version": "4.2.2-1",
+      "size": 502512,
+      "installed_size": 1073104,
+      "sha256": "4f7642ab2b5e5a57c65150457c7cbdcf6dfe9a9b2f0f96a88b262f867709655b",
+      "released": "2025-05-27"
+    },
+    {
+      "name": "ncurses",
+      "version": "6.6-2",
+      "size": 1447138,
+      "installed_size": 4910679,
+      "sha256": "541ffd5032464d681248f9d8ed549e8f1c4e44235dd63237070d5b25802fff3f",
+      "released": "2026-04-08"
+    },
+    {
+      "name": "nettle",
+      "version": "4.0-1.1",
+      "size": 554268,
+      "installed_size": 1397962,
+      "sha256": "953a0637c915aa7d54bf1da20b0df513a3d7f540c769c8ffa145ceb8bb38baa1",
+      "released": "2026-06-10"
+    },
+    {
+      "name": "nftables",
+      "version": "1:1.1.7-3",
+      "size": 565064,
+      "installed_size": 1429850,
+      "sha256": "56b6aa7158ff7396d167e846eeb1e4fdcca34bb35946b1399df52a8854a728d2",
+      "released": "2026-11-16"
+    },
+    {
+      "name": "npth",
+      "version": "1.8-1",
+      "size": 34607,
+      "installed_size": 133225,
+      "sha256": "cad10d4cda4976661a67a994052d647ad931fff5d2a145ff85bc102b81ff5dc5",
+      "released": "2024-12-10"
+    },
+    {
+      "name": "numactl",
+      "version": "2.0.19-1.1",
+      "size": 106329,
+      "installed_size": 513441,
+      "sha256": "97964bd5df6e76653183f82ac3b8fcbc60160f7046692be4a71a2d23014c55f3",
+      "released": "2026-10-20"
+    },
+    {
+      "name": "openssl",
+      "version": "4.1.1-1",
+      "size": 6733854,
+      "installed_size": 13894127,
+      "sha256": "961286706d5a452faaf98250301ba138f802ff3b92d1826259dd32ea5956cfc7",
+      "released": "2026-12-04"
+    },
+    {
+      "name": "p11-kit",
+      "version": "0.26.5-1",
+      "size": 354037,
+      "installed_size": 1465565,
+      "sha256": "27d876cbb1a73dd35473f34d5f6fbae6c8826b091320a97d76468e12fd39106a",
+      "released": "2026-11-04"
+    },
+    {
+      "name": "pacman",
+      "version": "7.1.0.r9.g54d9411-4",
+      "size": 1262204,
+      "installed_size": 5505491,
+      "sha256": "85c8a771577da45c05b03be0e3ba5eb65871ad45fc4bf1fe1d19b1add2b43fe8",
+      "released": "2026-11-02"
+    },
+    {
+      "name": "pam",
+      "version": "1.7.3-1",
+      "size": 773335,
+      "installed_size": 5546672,
+      "sha256": "ba293bcd0b3f802b86466508f232fe489378be6a95a7dec2db2fd8f69c9e4351",
+      "released": "2026-10-28"
+    },
+    {
+      "name": "pambase",
+      "version": "20260616-1",
+      "size": 3938,
+      "installed_size": 2794,
+      "sha256": "c4fc9e24afb303e3d636bf7cdd134fab3f71b1d52be8410816f88186395d5a90",
+      "released": "2026-09-09"
+    },
+    {
+      "name": "pciutils",
+      "version": "3.15.0-1",
+      "size": 190166,
+      "installed_size": 616470,
+      "sha256": "37729db4ff638522a49eb28005a30f2933dcb6b955475359418f00a7b96451e1",
+      "released": "2026-04-09"
+    },
+    {
+      "name": "pcre2",
+      "version": "10.50-1",
+      "size": 2550575,
+      "installed_size": 9206170,
+      "sha256": "9fb7d30b1abec4da0a940697e27c370ba26e66b65184d1d17b2e4512cc2c6354",
+      "released": "2026-12-19"
+    },
+    {
+      "name": "pinentry",
+      "version": "1.3.3-1",
+      "size": 202897,
+      "installed_size": 953531,
+      "sha256": "dc32b2d78405d47577b45de739b6aa43cb7a50c8f13c13d4b40e25420b6279c0",
+      "released": "2026-09-07"
+    },
+    {
+      "name": "popt",
+      "version": "1.19-2",
+      "size": 95466,
+      "installed_size": 264684,
+      "sha256": "081c71b5725b5068a81a3390519bd7f77000a9d245c7c5748e51a4826203732c",
+      "released": "2024-09-22"
+    },
+    {
+      "name": "powerpc-utils",
+      "version": "1.3.10-1",
+      "size": 296923,
+      "installed_size": 1594509,
+      "sha256": "68a886ccb00f2d78d4bf6cd1b2a1c810cc26943fa1940ffd633dcfa4bbfefa34",
+      "released": "2026-10-20"
+    },
+    {
+      "name": "procps-ng",
+      "version": "4.0.7-1",
+      "size": 1153064,
+      "installed_size": 3492441,
+      "sha256": "16911712c34ddab77f5afc4a84daaa5a8b6ea6aa8a2028eff6a8a6edc3f763d3",
+      "released": "2026-10-27"
+    },
+    {
+      "name": "psmisc",
+      "version": "23.7-2",
+      "size": 294430,
+      "installed_size": 1054068,
+      "sha256": "65eb2c91266fe3b4909060a2417cd1a7d89f37e9d6d894d037350f92a68ca632",
+      "released": "2026-07-18"
+    },
+    {
+      "name": "readline",
+      "version": "8.3.6-1",
+      "size": 511525,
+      "installed_size": 1696241,
+      "sha256": "35508496819ef3779755df50d451e1801d2d887eccc6011dc979580f6e5ac297",
+      "released": "2026-10-27"
+    },
+    {
+      "name": "sed",
+      "version": "4.10-2",
+      "size": 311876,
+      "installed_size": 892914,
+      "sha256": "b2e8f8bf5db6835586d4083ad0ff732d7d5ee0b2d308265d823e9a6b53841492",
+      "released": "2026-09-03"
+    },
+    {
+      "name": "shadow",
+      "version": "4.20.5.arch1-1",
+      "size": 1384237,
+      "installed_size": 4498656,
+      "sha256": "2fc3c1ed635a0c303d79abcc8d75790c0a6cbba93989b110b5af3b8ed62d9468",
+      "released": "2026-12-17"
+    },
+    {
+      "name": "sqlite",
+      "version": "3.54.1-1",
+      "size": 9878871,
+      "installed_size": 21720909,
+      "sha256": "edf31e1d5106960cc33940058e903bfde155f2e3f9e0ee54a4046a624d696ed2",
+      "released": "2026-11-06"
+    },
+    {
+      "name": "systemd",
+      "version": "262.2-1",
+      "size": 13119029,
+      "installed_size": 49876943,
+      "sha256": "9162f366df7d49b29497605d51b8d711d0b38d8c18b377b5ddb222fbf2ee2cf3",
+      "released": "2026-11-07"
+    },
+    {
+      "name": "systemd-libs",
+      "version": "262.2-1",
+      "size": 1820159,
+      "installed_size": 4398127,
+      "sha256": "338f7a6b58f788d23248e5f8088b5deec0705625e80b9c49f84f58a6a92b7f50",
+      "released": "2026-11-07"
+    },
+    {
+      "name": "systemd-sysvcompat",
+      "version": "262.2-1",
+      "size": 7556,
+      "installed_size": 2913,
+      "sha256": "6b95d821b3865714ae339f83640a32e1f47968ff9f3a24b2071aeedf598349a5",
+      "released": "2026-11-07"
+    },
+    {
+      "name": "tar",
+      "version": "1.35-5",
+      "size": 930942,
+      "installed_size": 3050663,
+      "sha256": "71ab26e24ef368bae601106376fa59dc6a3c8a778d0552ba118844bdbf6a0c52",
+      "released": "2026-11-12"
+    },
+    {
+      "name": "tpm2-tss",
+      "version": "4.2.0-3",
+      "size": 1119753,
+      "installed_size": 4862495,
+      "sha256": "50bc864e6431a12241cbd8d161404ae368078e89f16081d4cf9927743946b525",
+      "released": "2026-10-28"
+    },
+    {
+      "name": "tzdata",
+      "version": "2026f-1",
+      "size": 397507,
+      "installed_size": 1758047,
+      "sha256": "a33f485b501b16dda9680fe23f7efcbd00ffef58aff41a97d2d941c2aaa5233d",
+      "released": "2026-12-18"
+    },
+    {
+      "name": "util-linux",
+      "version": "2.42.4-1",
+      "size": 8108717,
+      "installed_size": 25880852,
+      "sha256": "dd1d1c9b14cc682d209950805a9c0c6b845f03bfa03e628527d0a8f872436f82",
+      "released": "2026-10-28"
+    },
+    {
+      "name": "util-linux-libs",
+      "version": "2.42.4-1",
+      "size": 705679,
+      "installed_size": 1943034,
+      "sha256": "ab167f526cf9f368cf365242f5ec2637f686d1d6d9810558d4216ee73cc85acd",
+      "released": "2026-10-28"
+    },
+    {
+      "name": "xz",
+      "version": "5.8.4-1",
+      "size": 1043090,
+      "installed_size": 3386593,
+      "sha256": "e858a2e6f97522defff5931919775cf66e1a3643616465a82107c81a6dc08d62",
+      "released": "2026-10-28"
+    },
+    {
+      "name": "zlib",
+      "version": "1:1.4-1",
+      "size": 102584,
+      "installed_size": 258614,
+      "sha256": "a6d8de484bf0e6f804e4f86ddf915cc776c1d7e4232657ad6832595e39b69087",
+      "released": "2026-12-18"
+    },
+    {
+      "name": "zstd",
+      "version": "1.6.0-1",
+      "size": 643920,
+      "installed_size": 1714776,
+      "sha256": "674090acf51cb4c1199ddcb0e676f035b51bf20e313250112efc3129e6f89c33",
+      "released": "2026-11-25"
+    }
+  ],
+  "package_count": 140
+}
